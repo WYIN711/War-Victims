@@ -37,7 +37,12 @@ export function getConflicts(): Conflict[] {
 }
 
 export function getVictimsByConflict(slug: string): Victim[] {
-  return victimsByConflict[slug] ?? [];
+  const victims = victimsByConflict[slug] ?? [];
+  return [...victims].sort((a, b) => {
+    if (!a.dateOfDeath) return 1;
+    if (!b.dateOfDeath) return -1;
+    return b.dateOfDeath.localeCompare(a.dateOfDeath);
+  });
 }
 
 export function getAllVictims(): Victim[] {
