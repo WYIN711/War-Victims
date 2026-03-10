@@ -88,9 +88,11 @@ War Victims/
 │   ├── crop-minab-photos.mjs    # Auto-detects & crops portraits from newspaper image
 │   └── update-gaza-photos.mjs   # Batch photo URL updates for Gaza victims
 ├── docs/
-│   └── DATA-SOURCES.md          # Data source evaluations, scraping lessons, known gaps
+│   ├── DATA-SOURCES.md          # Data source evaluations, scraping lessons, known gaps
+│   └── OPERATIONS.md            # Deployment, sync, and pipeline operations guide
 ├── .github/workflows/
-│   └── daily-update.yml         # Daily automated data update pipeline
+│   ├── daily-update.yml         # Daily automated data update pipeline
+│   └── deploy.yml               # Auto-deploy on push to main (site content changes)
 ├── logs/                         # Pipeline logs, backups, and audit trails
 ├── astro.config.mjs
 ├── tailwind.config.mjs
@@ -144,6 +146,19 @@ node scripts/validate-data.mjs --structural-only
 | Task | Time (HKT) | Workflow |
 |------|------------|----------|
 | Full data update pipeline | Daily 16:00 | `daily-update.yml` |
+| Auto-deploy on push | On push to main | `deploy.yml` |
+
+### Local Data → Cloud Sync
+
+```bash
+# Option A: Direct deploy from local machine
+npm run deploy          # build + S3 sync + CloudFront invalidation
+
+# Option B: Push to GitHub (triggers auto-deploy)
+npm run sync            # git add + commit + push → triggers deploy.yml
+```
+
+See `docs/OPERATIONS.md` for full operations guide.
 
 ## Scripts
 

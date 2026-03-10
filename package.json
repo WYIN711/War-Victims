@@ -11,7 +11,9 @@
     "research": "node scripts/update-data.mjs",
     "research:iran": "node scripts/research-iran.mjs",
     "validate": "node scripts/validate-data.mjs",
-    "pipeline": "node scripts/scrape-sources.mjs --output-pending --limit=200 && node scripts/update-data.mjs --output-pending --skip-gaza && node scripts/research-iran.mjs --output-pending --recent-only && node scripts/validate-data.mjs"
+    "pipeline": "node scripts/scrape-sources.mjs --output-pending --limit=200 && node scripts/update-data.mjs --output-pending --skip-gaza && node scripts/research-iran.mjs --output-pending --recent-only && node scripts/validate-data.mjs",
+    "deploy": "npm run build && aws s3 sync dist/ s3://war-victims-memorial-site --delete --profile binky --region ap-northeast-1 && aws cloudfront create-invalidation --distribution-id E2PBRZEIZTMVXL --paths '/*' --profile binky",
+    "sync": "git add -A && git commit -m 'chore: data update' && git push"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.78.0",
