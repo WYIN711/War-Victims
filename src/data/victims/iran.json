@@ -9,7 +9,7 @@
     "gender": "male",
     "dateOfDeath": "2024-04-01",
     "location": "Damascus, Syria — Israeli strike on Iranian Consulate",
-    "photo": "https://static-cdn.toi-media.com/www/uploads/2024/04/20190825013230Mohammad_Reza_Zahedi_2017-07-03-e1711987004173.jpg",
+    "photo": "/photos/iran/mohammad-reza-zahedi.jpg",
     "source": "https://www.aljazeera.com/news/2024/4/1/several-killed-in-israeli-strike-on-iranian-consulate-in-damascus-reports",
     "conflict": "iran"
   },
@@ -37,7 +37,7 @@
     "gender": "female",
     "dateOfDeath": "2025-06-16",
     "location": "Petah Tikva, Israel — Iranian missile strike, Twelve-Day War (Holocaust survivor)",
-    "photo": "https://aish.com/wp-content/uploads/2025/06/CIVILIAN-CASUALTIES-IN-THE-WAR-AGAINST-IRAN_htm_cf83eaf5.jpg",
+    "photo": "/photos/iran/ivette-shmilovitz.jpg",
     "source": "https://www.timesofisrael.com/these-are-the-28-victims-killed-in-iranian-missile-attacks-during-the-12-day-conflict",
     "conflict": "iran"
   },
@@ -65,7 +65,7 @@
     "gender": "female",
     "dateOfDeath": "2025-06-15",
     "location": "Bat Yam, Israel — Iranian missile strike, Twelve-Day War (Holocaust survivor from Bulgaria)",
-    "photo": "https://aish.com/wp-content/uploads/2025/06/CIVILIAN-CASUALTIES-IN-THE-WAR-AGAINST-IRAN_htm_1cf84eb2.jpg",
+    "photo": "/photos/iran/belina-ashkenazi.jpg",
     "source": "https://www.ynetnews.com/article/s1k6l86qgl",
     "conflict": "iran"
   },
@@ -163,7 +163,7 @@
     "gender": "female",
     "dateOfDeath": "2025-06-15",
     "location": "Bat Yam, Israel — Iranian missile strike, Twelve-Day War",
-    "photo": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2025/06/15/H18yaY37xx/H18yaY37xx_0_0_1056_1280_0_large.jpg",
+    "photo": "/photos/iran/efrat-saranga.jpg",
     "source": "https://www.ynetnews.com/article/h1p2ou27xx",
     "conflict": "iran"
   },
@@ -177,7 +177,7 @@
     "gender": "male",
     "dateOfDeath": "2025-06-15",
     "location": "Bat Yam, Israel — Iranian missile strike, survived by wife and three children",
-    "photo": "https://2.a7.org/files/pictures/781x439/1191918.jpg",
+    "photo": "/photos/iran/meir-vaknin.jpg",
     "source": "https://www.israelnationalnews.com/news/410111",
     "conflict": "iran"
   },
@@ -191,7 +191,7 @@
     "gender": "female",
     "dateOfDeath": "2025-06-15",
     "location": "Bat Yam, Israel — Ukrainian girl in Israel for leukemia treatment, killed by Iranian missile",
-    "photo": "https://ynet-pic1.yit.co.il/cdn-cgi/image/format=auto/picserver6/crop_images/2025/06/18/SJMPsr11eExg/SJMPsr11eExg_0_0_567_569_0_x-large.jpg",
+    "photo": "/photos/iran/anastasia-buryk.jpg",
     "source": "https://euromaidanpress.com/2025/06/20/irans-missiles-kill-7-year-old-ukrainian-girl-seeking-leukemia-treatment-in-israel/",
     "conflict": "iran"
   },
@@ -303,7 +303,7 @@
     "gender": "female",
     "dateOfDeath": "2025-06-24",
     "location": "Beersheba, Israel — Iranian missile strike in final days of Twelve-Day War",
-    "photo": "https://ynet-pic1.yit.co.il/cdn-cgi/image/format=auto/picserver6/crop_images/2025/06/24/Hkb11SBuEgx/Hkb11SBuEgx_0_131_753_718_0_x-large.jpg",
+    "photo": "/photos/iran/noa-boguslavsky.jpg",
     "source": "https://www.ynetnews.com/article/b14eivuell",
     "conflict": "iran"
   },
@@ -317,7 +317,7 @@
     "gender": "female",
     "dateOfDeath": "2025-06-24",
     "location": "Beersheba, Israel — Iranian missile strike",
-    "photo": "https://ynet-pic1.yit.co.il/cdn-cgi/image/format=auto/picserver6/crop_images/2025/06/24/S1EimF00Nxe/S1EimF00Nxe_1_27_676_381_0_x-large.jpg",
+    "photo": "/photos/iran/naomi-shaanan.jpg",
     "source": "https://www.ynetnews.com/article/b14eivuell",
     "conflict": "iran"
   },
@@ -331,7 +331,7 @@
     "gender": "female",
     "dateOfDeath": "2025-06-13",
     "location": "Iran — Killed by Israeli airstrike, Twelve-Day War",
-    "photo": "https://www.aljazeera.com/wp-content/uploads/2025/06/niloufar-1750098299.jpg",
+    "photo": "/photos/iran/niloufar-ghalehvand.jpg",
     "source": "https://www.aljazeera.com/news/2025/6/16/athlete-pilates-instructor-teacher-human-toll-of-israels-attack-on-iran",
     "conflict": "iran"
   },
@@ -345,7 +345,7 @@
     "gender": "male",
     "dateOfDeath": "2025-06-13",
     "location": "Iran — Killed by Israeli airstrike, Twelve-Day War",
-    "photo": "https://www.aljazeera.com/wp-content/uploads/2025/06/parsa.2-1750098310.webp",
+    "photo": "/photos/iran/parsa-mansour.jpg",
     "source": "https://www.aljazeera.com/news/2025/6/16/athlete-pilates-instructor-teacher-human-toll-of-israels-attack-on-iran",
     "conflict": "iran"
   },
@@ -359,7 +359,7 @@
     "gender": "male",
     "dateOfDeath": "2025-06-13",
     "location": "Iran — Killed by Israeli airstrike, Twelve-Day War",
-    "photo": "https://www.aljazeera.com/wp-content/uploads/2025/06/ehsan.2-1750098304.jpg",
+    "photo": "/photos/iran/ehsan-bayrami.jpg",
     "source": "https://www.aljazeera.com/news/2025/6/16/athlete-pilates-instructor-teacher-human-toll-of-israels-attack-on-iran",
     "conflict": "iran"
   },
@@ -1997,7 +1997,7 @@
     "gender": "male",
     "dateOfDeath": "2026-03-01",
     "location": "Port Shuaiba, Kuwait — US Army Captain killed by Iranian drone strike on operations center; 103rd Sustainment Command, Army Reserve; from Winter Haven, Florida",
-    "photo": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-760w,f_auto,q_auto:best/rockcms/2026-03/CaptKhorkCody-5feadc.jpg",
+    "photo": "/photos/iran/cody-a-khork.jpg",
     "source": "https://www.nbcnews.com/news/military/us-service-members-killed-iran-war-rcna261608",
     "conflict": "iran"
   },
@@ -2011,7 +2011,7 @@
     "gender": "male",
     "dateOfDeath": "2026-03-01",
     "location": "Port Shuaiba, Kuwait — US Army Sergeant First Class killed by Iranian drone strike; 103rd Sustainment Command, Army Reserve; from Bellevue, Nebraska",
-    "photo": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-760w,f_auto,q_auto:best/rockcms/2026-03/Sgt1stClassTeitjansNoah-bebd8a.jpg",
+    "photo": "/photos/iran/noah-l-tietjens.jpg",
     "source": "https://www.nbcnews.com/news/military/us-service-members-killed-iran-war-rcna261608",
     "conflict": "iran"
   },
@@ -2025,7 +2025,7 @@
     "gender": "female",
     "dateOfDeath": "2026-03-01",
     "location": "Port Shuaiba, Kuwait — US Army Sergeant First Class killed by Iranian drone strike; 103rd Sustainment Command, Army Reserve; mother of two; from White Bear Lake, Minnesota",
-    "photo": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-760w,f_auto,q_auto:best/rockcms/2026-03/Sgt1stClassAmorNicole-4df780.jpg",
+    "photo": "/photos/iran/nicole-m-amor.jpg",
     "source": "https://www.nbcnews.com/news/military/us-service-members-killed-iran-war-rcna261608",
     "conflict": "iran"
   },
@@ -2039,7 +2039,7 @@
     "gender": "male",
     "dateOfDeath": "2026-03-01",
     "location": "Port Shuaiba, Kuwait — US Army Specialist killed by Iranian drone strike; 103rd Sustainment Command, Army Reserve; former Eagle Scout; from West Des Moines, Iowa",
-    "photo": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-760w,f_auto,q_auto:best/rockcms/2026-03/SgtCoadyDeclan-8335a4.jpg",
+    "photo": "/photos/iran/declan-j-coady.jpg",
     "source": "https://www.nbcnews.com/news/military/us-service-members-killed-iran-war-rcna261608",
     "conflict": "iran"
   },
@@ -2053,7 +2053,7 @@
     "gender": "male",
     "dateOfDeath": "2026-03-01",
     "location": "Port Shuaiba, Kuwait — US Army Major killed by Iranian drone strike on operations center; 103rd Sustainment Command, Army Reserve; from Indianola, Iowa",
-    "photo": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-760w,f_auto,q_auto:best/rockcms/2026-03/260304-jeffrey-obrien-army-ww-1936-1c2e6d.jpg",
+    "photo": "/photos/iran/jeffrey-obrien.jpg",
     "source": "https://www.nbcnews.com/news/military/us-service-members-killed-iran-war-rcna261608",
     "conflict": "iran"
   },
@@ -2067,7 +2067,7 @@
     "gender": "male",
     "dateOfDeath": "2026-03-01",
     "location": "Port Shuaiba, Kuwait — US Army Chief Warrant Officer 3 killed by Iranian drone strike; 103rd Sustainment Command, Army Reserve; from Sacramento, California",
-    "photo": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-760w,f_auto,q_auto:best/rockcms/2026-03/260304-Marzan-Robert-army-ww-1935-51ce7c.jpg",
+    "photo": "/photos/iran/robert-marzan.jpg",
     "source": "https://www.nbcnews.com/news/military/us-service-members-killed-iran-war-rcna261608",
     "conflict": "iran"
   },
@@ -2081,7 +2081,7 @@
     "gender": "male",
     "dateOfDeath": "2026-03-08",
     "location": "Prince Sultan Air Base, Saudi Arabia — US Army Sergeant died of wounds sustained March 1 in Iranian attack; 1st Space Battalion, 1st Space Brigade, Fort Carson; from Glendale, Kentucky; posthumously promoted to Staff Sergeant",
-    "photo": "https://d3i6fh83elv35t.cloudfront.net/static/2026/03/2026-03-09T215134Z_1995339189_RC221KAPPY6T_RTRMADP_3_IRAN-CRISIS-1024x683.jpg",
+    "photo": "/photos/iran/benjamin-n-pennington.jpg",
     "source": "https://www.pbs.org/newshour/nation/kentucky-soldier-stationed-in-saudi-arabia-is-7th-u-s-military-death-in-iran-war",
     "conflict": "iran"
   },

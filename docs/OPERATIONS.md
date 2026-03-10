@@ -8,6 +8,7 @@ How to update data, deploy the site, and manage the automated pipeline.
 |------|---------|-------|
 | Local data → Cloud | `npm run deploy` | Local terminal |
 | Push data to GitHub | `npm run sync` | Local terminal |
+| Localize external photos | `node scripts/localize-photos.mjs` | Local terminal |
 | Full pipeline (local) | `npm run pipeline` | Local terminal |
 | Manual deploy (CI) | GitHub Actions → Deploy Site → Run workflow | GitHub UI |
 | Manual pipeline (CI) | GitHub Actions → Daily Data Update → Run workflow | GitHub UI |
@@ -158,7 +159,61 @@ The `war-victims-ci` IAM user has minimal permissions:
 - **S3**: PutObject, DeleteObject, GetObject, ListBucket on `war-victims-memorial-site`
 - **CloudFront**: CreateInvalidation on distribution `E2PBRZEIZTMVXL`
 
-## 4. Manual Deployment (without GitHub Actions)
+## 4. Photo Management
+
+Victim photos are stored on **S3** (served via CloudFront), NOT in git. This keeps the repo lean and ensures fast loading from CDN.
+
+### Why localize photos?
+
+External photo URLs break over time — websites restructure, CDNs change, images get removed. By downloading and storing photos on our own S3 bucket, we:
+- **Preserve photos permanently** — no dependency on external sites
+- **Serve from CloudFront** — fast, globally cached, consistent
+- **Standardize sizes** — all resized to 200x200 for small file size (~8-15KB each)
+- **Set long cache headers** — `Cache-Control: public, max-age=31536000, immutable`
+
+### Localize new external photos
+
+When new victim entries are added with external photo URLs (`https://...`), run:
+
+```bash
+node scripts/localize-photos.mjs
+```
+
+This script:
+1. Scans all victim JSON files for external `photo` URLs
+2. Downloads each image, resizes to 200x200 JPG
+3. Uploads to S3 at `photos/{conflict}/{name-slug}.jpg`
+4. Updates the JSON to use the local `/photos/...` path
+5. Skips photos already on S3
+
+After running, commit the JSON changes and push:
+
+```bash
+git add src/data/victims/
+git commit -m "chore: localize external photos to S3"
+git push
+```
+
+The photos are already on S3 — the deploy workflow only needs to rebuild the site HTML.
+
+### Add photos manually
+
+To add a photo for a specific victim:
+
+```bash
+# 1. Resize to 200x200
+npx sharp-cli -i photo.jpg -o resized.jpg resize 200 200 --fit cover
+
+# 2. Upload to S3
+aws s3 cp resized.jpg s3://war-victims-memorial-site/photos/{conflict}/{name-slug}.jpg \
+  --profile binky --region ap-northeast-1 \
+  --content-type image/jpeg \
+  --cache-control "public, max-age=31536000, immutable"
+
+# 3. Update the victim's "photo" field in the JSON to "/photos/{conflict}/{name-slug}.jpg"
+```
+
+## 5. Manual Deployment (without GitHub Actions)
 
 For deploying directly from your local machine:
 

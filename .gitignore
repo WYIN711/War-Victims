@@ -23,6 +23,9 @@ logs/
 # AWS SAM build artifacts
 aws/.aws-sam/
 
+# photo download cache
+.photo-cache/
+
 # macOS-specific files
 .DS_Store
 

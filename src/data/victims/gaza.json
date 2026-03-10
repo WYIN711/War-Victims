@@ -107,7 +107,7 @@
     "gender": "female",
     "dateOfDeath": "2023-10-07",
     "location": "Re'im, Nova Music Festival, Southern Israel",
-    "photo": "https://res.cloudinary.com/october7memorial/image/upload/c_scale,w_auto,q_auto,f_auto,fl_lossy/v1697182020/memorial/089658a1/shani-louk.jpg",
+    "photo": "/photos/gaza/shani-louk.jpg",
     "source": "https://en.wikipedia.org/wiki/Killing_of_Shani_Louk",
     "conflict": "gaza"
   },
@@ -135,7 +135,7 @@
     "gender": "male",
     "dateOfDeath": "2023-10-07",
     "location": "Re'im, Nova Music Festival, Southern Israel",
-    "photo": "https://upload.wikimedia.org/wikipedia/he/d/dd/%D7%A2%D7%A0%D7%A8_%D7%A9%D7%A4%D7%99%D7%A8%D7%90.jpg",
+    "photo": "/photos/gaza/aner-shapira.jpg",
     "source": "https://en.wikipedia.org/wiki/Nova_music_festival_massacre",
     "conflict": "gaza"
   },
@@ -149,7 +149,7 @@
     "gender": "male",
     "dateOfDeath": "2024-08-29",
     "location": "Rafah, Gaza (held hostage since Oct 7 attack at Re'im festival)",
-    "photo": "https://assets3.cbsnewsstatic.com/hub/i/r/2024/09/01/6c2364c6-ceab-4a63-a314-ec852136be4d/thumbnail/620x413/48a5740c49c32a34fac0e814a4701edb/ap24245188530893.jpg",
+    "photo": "/photos/gaza/hersh-goldberg-polin.jpg",
     "source": "https://en.wikipedia.org/wiki/Kidnapping_and_killing_of_Hersh_Goldberg-Polin",
     "conflict": "gaza"
   },
@@ -163,7 +163,7 @@
     "gender": "female",
     "dateOfDeath": "2024-08-29",
     "location": "Rafah, Gaza (held hostage since Oct 7 attack at Re'im festival)",
-    "photo": "https://assets1.cbsnewsstatic.com/hub/i/r/2024/09/01/ba6dd171-9bfb-4bbb-9412-a886c076dad5/thumbnail/620x646/0ac7c328c039cccb39b4a2008607ccf8/ap24245188572827.jpg",
+    "photo": "/photos/gaza/eden-yerushalmi.jpg",
     "source": "https://www.cbsnews.com/news/who-were-the-gaza-hostages-israel-hamas-hersh-goldberg-polin/",
     "conflict": "gaza"
   },
@@ -177,7 +177,7 @@
     "gender": "female",
     "dateOfDeath": "2024-08-29",
     "location": "Rafah, Gaza (held hostage since Oct 7 attack at Kibbutz Be'eri)",
-    "photo": "https://assets1.cbsnewsstatic.com/hub/i/r/2024/09/01/7ae05ac0-4722-4046-baa6-520382f402c8/thumbnail/620x1361/e3b5655886dd2b240e7e5e6139398769/ap24245188553163.jpg",
+    "photo": "/photos/gaza/carmel-gat.jpg",
     "source": "https://www.cbsnews.com/news/who-were-the-gaza-hostages-israel-hamas-hersh-goldberg-polin/",
     "conflict": "gaza"
   },
@@ -191,7 +191,7 @@
     "gender": "male",
     "dateOfDeath": "2024-08-29",
     "location": "Rafah, Gaza (held hostage since Oct 7 attack at Re'im festival)",
-    "photo": "https://assets1.cbsnewsstatic.com/hub/i/r/2024/09/01/e8a5c198-d10b-40f7-b602-1f325f82a6cb/thumbnail/620x620/33c5101204ce31d133477c245cda2de7/ap24245188578865.jpg",
+    "photo": "/photos/gaza/almog-sarusi.jpg",
     "source": "https://www.cbsnews.com/news/who-were-the-gaza-hostages-israel-hamas-hersh-goldberg-polin/",
     "conflict": "gaza"
   },
@@ -205,7 +205,7 @@
     "gender": "male",
     "dateOfDeath": "2024-08-29",
     "location": "Rafah, Gaza (held hostage since Oct 7 attack at Re'im festival)",
-    "photo": "https://assets3.cbsnewsstatic.com/hub/i/r/2024/09/01/e5129596-735e-4e3e-92f2-505d4ca4f7c8/thumbnail/620x620/fc5dec4deab41747f9ecf99881998c4b/ap24245188531036.jpg",
+    "photo": "/photos/gaza/ori-danino.jpg",
     "source": "https://www.cbsnews.com/news/who-were-the-gaza-hostages-israel-hamas-hersh-goldberg-polin/",
     "conflict": "gaza"
   },
@@ -219,7 +219,7 @@
     "gender": "male",
     "dateOfDeath": "2024-08-29",
     "location": "Rafah, Gaza (held hostage since Oct 7 attack at Re'im festival)",
-    "photo": "https://assets1.cbsnewsstatic.com/hub/i/r/2024/09/01/a4623990-c949-42ce-9ca5-fc2d20441e79/thumbnail/620x646/4bb184b59553a2caf96bb89b0004b5ca/ap24245188536561.jpg",
+    "photo": "/photos/gaza/alex-lobanov.jpg",
     "source": "https://www.cbsnews.com/news/who-were-the-gaza-hostages-israel-hamas-hersh-goldberg-polin/",
     "conflict": "gaza"
   },
@@ -275,7 +275,7 @@
     "gender": "female",
     "dateOfDeath": "2024-01-29",
     "location": "Tel al-Hawa, Gaza City",
-    "photo": "https://www.hindrajabfoundation.org/api/media/file/signal-2025-10-21-162837_002.jpeg",
+    "photo": "/photos/gaza/hind-rajab.jpg",
     "source": "https://en.wikipedia.org/wiki/Killing_of_Hind_Rajab",
     "conflict": "gaza"
   },
@@ -289,7 +289,7 @@
     "gender": "male",
     "dateOfDeath": "2023-12-06",
     "location": "Gaza City",
-    "photo": "https://www.aljazeera.com/wp-content/uploads/2023/12/WhZipzzR_400x400-1-1702030787.jpg",
+    "photo": "/photos/gaza/refaat-alareer.jpg",
     "source": "https://www.aljazeera.com/video/newsfeed/2023/12/8/poet-professor-and-writer-refaat-alareer-killed-in-israeli-strike",
     "conflict": "gaza"
   },
@@ -317,7 +317,7 @@
     "gender": "male",
     "dateOfDeath": "2023-12-02",
     "location": "Al-Faluja, Gaza City",
-    "photo": "https://gufsjp.org/wp-content/uploads/2024/04/sufian-tayeh-poster.jpg",
+    "photo": "/photos/gaza/sufian-tayeh.jpg",
     "source": "https://www.timeshighereducation.com/news/gaza-university-president-killed-israeli-air-strike",
     "conflict": "gaza"
   },
@@ -331,7 +331,7 @@
     "gender": "male",
     "dateOfDeath": "2023-11-14",
     "location": "Gaza City",
-    "photo": "https://gufsjp.org/wp-content/uploads/2024/04/muhammad-eid-shabir-poster.jpg",
+    "photo": "/photos/gaza/muhammad-eid-shabir.jpg",
     "source": "https://www.middleeasteye.net/news/israel-palestine-gaza-war-scientists-academics-killed",
     "conflict": "gaza"
   },
@@ -359,7 +359,7 @@
     "gender": "male",
     "dateOfDeath": "2023-12-31",
     "location": "Gaza",
-    "photo": "https://gufsjp.org/wp-content/uploads/2024/04/said-al-zubda-poster.jpg",
+    "photo": "/photos/gaza/said-al-zubda.jpg",
     "source": "https://al-fanarmedia.org/2024/10/grim-anniversary-remembering-palestinian-academics-killed-in-gaza-war/",
     "conflict": "gaza"
   },
@@ -429,7 +429,7 @@
     "gender": "male",
     "dateOfDeath": "2023-12-15",
     "location": "Khan Younis, Gaza",
-    "photo": "https://www.aljazeera.com/wp-content/uploads/2023/12/Samer-Abudaqa2-1702665948.png",
+    "photo": "/photos/gaza/samer-abudaqa.jpg",
     "source": "https://www.aljazeera.com/news/2023/12/15/two-al-jazeera-journalists-wounded-in-israeli-attack-in-southern-gaza",
     "conflict": "gaza"
   },
@@ -443,7 +443,7 @@
     "gender": "male",
     "dateOfDeath": "2024-01-07",
     "location": "Khan Younis, Gaza",
-    "photo": "https://www.aljazeera.com/wp-content/uploads/2023/10/Screenshot-2023-10-26-at-4.22.26-PM-copy-1698336607.jpg",
+    "photo": "/photos/gaza/hamza-al-dahdouh.jpg",
     "source": "https://www.aljazeera.com/news/2024/1/7/hamza-son-of-al-jazeeras-wael-dahdouh-killed-in-israeli-attack-in-gaza",
     "conflict": "gaza"
   },
@@ -457,7 +457,7 @@
     "gender": "male",
     "dateOfDeath": "2024-07-31",
     "location": "Gaza City",
-    "photo": "https://www.aljazeera.com/wp-content/uploads/2024/07/GI8pa5NXEAaK6j0-1710767888-1722437834.jpeg",
+    "photo": "/photos/gaza/ismail-al-ghoul.jpg",
     "source": "https://www.aljazeera.com/news/2025/8/11/here-are-the-names-of-the-journalists-israel-killed-in-gaza",
     "conflict": "gaza"
   },
@@ -485,7 +485,7 @@
     "gender": "male",
     "dateOfDeath": "2024-12-15",
     "location": "Nuseirat Camp, Central Gaza",
-    "photo": "https://network.aljazeera.net/sites/default/files/press/2024/Ahmed%20Al-Louh%203.png",
+    "photo": "/photos/gaza/ahmed-al-louh.jpg",
     "source": "https://www.aljazeera.com/news/2025/8/11/here-are-the-names-of-the-journalists-israel-killed-in-gaza",
     "conflict": "gaza"
   },
@@ -639,7 +639,7 @@
     "gender": "male",
     "dateOfDeath": "2025-08-25",
     "location": "Nasser Hospital, Khan Younis, Gaza",
-    "photo": "https://www.aljazeera.com/wp-content/uploads/2025/08/2025-08-25T141653Z_2042552785_RC2EEGA2B0GG_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA-JOURNALISTS-1-1756133473.jpg",
+    "photo": "/photos/gaza/mohammad-salama.jpg",
     "source": "https://www.aljazeera.com/news/2025/8/11/here-are-the-names-of-the-journalists-israel-killed-in-gaza",
     "conflict": "gaza"
   },
@@ -709,7 +709,7 @@
     "gender": "male",
     "dateOfDeath": "2024-06-25",
     "location": "Gaza City (MSF physiotherapist)",
-    "photo": "https://www.doctorswithoutborders.org/sites/default/files/styles/standout_mbt_553_519/public/Fadi-Al-Wadiya.png",
+    "photo": "/photos/gaza/fadi-al-wadiya.jpg",
     "source": "https://www.doctorswithoutborders.org/latest/statement-killing-fadi-al-wadiya",
     "conflict": "gaza"
   },
@@ -723,7 +723,7 @@
     "gender": "male",
     "dateOfDeath": "2025-04-01",
     "location": "Deir al-Balah, Gaza (MSF staff)",
-    "photo": "https://www.doctorswithoutborders.org/sites/default/files/styles/standout_mbt_553_519/public/Hussam%20Al%20Loulou_inline.png",
+    "photo": "/photos/gaza/hussam-al-louou.jpg",
     "source": "https://www.msf.org/remembering-our-colleagues-killed-gaza",
     "conflict": "gaza"
   },
@@ -737,7 +737,7 @@
     "gender": "male",
     "dateOfDeath": "2024-10-10",
     "location": "Jabalia, North Gaza (MSF staff, Kamal Adwan Hospital)",
-    "photo": "https://www.doctorswithoutborders.org/sites/default/files/styles/standout_mbt_553_519/public/Nasser%20Hamdi%20Abdelatif%20Al%20Shalfouh_1.png",
+    "photo": "/photos/gaza/nasser-hamdi-abdelatif-al-shalfouh.jpg",
     "source": "https://www.msf.org/remembering-our-colleagues-killed-gaza",
     "conflict": "gaza"
   },
@@ -751,7 +751,7 @@
     "gender": "male",
     "dateOfDeath": "2024-10-24",
     "location": "Khan Younis, Gaza (MSF staff)",
-    "photo": "https://www.doctorswithoutborders.org/sites/default/files/styles/standout_mbt_553_519/public/Hasan%20Suboh_0.png",
+    "photo": "/photos/gaza/hasan-suboh.jpg",
     "source": "https://www.msf.org/remembering-our-colleagues-killed-gaza",
     "conflict": "gaza"
   },
@@ -765,7 +765,7 @@
     "gender": "male",
     "dateOfDeath": "2024-11-01",
     "location": "Jabalia, North Gaza (MSF staff)",
-    "photo": "https://www.doctorswithoutborders.org/sites/default/files/styles/standout_mbt_553_519/public/Bilal_Okal.png",
+    "photo": "/photos/gaza/bilal-okal.jpg",
     "source": "https://www.msf.org/remembering-our-colleagues-killed-gaza",
     "conflict": "gaza"
   },
@@ -779,7 +779,7 @@
     "gender": "male",
     "dateOfDeath": "2025-09-16",
     "location": "Gaza (MSF nurse)",
-    "photo": "https://www.doctorswithoutborders.org/sites/default/files/styles/standout_mbt_553_519/public/Hussein-Alnajjar-1.png",
+    "photo": "/photos/gaza/hussein-alnajjar.jpg",
     "source": "https://www.msf.org/remembering-our-colleagues-killed-gaza",
     "conflict": "gaza"
   },
@@ -793,7 +793,7 @@
     "gender": "male",
     "dateOfDeath": "2025-03-18",
     "location": "Gaza (MSF laundry worker)",
-    "photo": "https://www.doctorswithoutborders.org/sites/default/files/styles/standout_mbt_553_519/public/Alaa%20Abd-Elsalam%20Ali%20Okal%20_0.jpg",
+    "photo": "/photos/gaza/alaa-abd-elsalam-ali-okal.jpg",
     "source": "https://www.msf.org/remembering-our-colleagues-killed-gaza",
     "conflict": "gaza"
   },
@@ -807,7 +807,7 @@
     "gender": "male",
     "dateOfDeath": "2025-06-01",
     "location": "Gaza (MSF occupational therapist)",
-    "photo": "https://www.doctorswithoutborders.org/sites/default/files/styles/standout_mbt_553_519/public/Omar%20Hayek%20.jpeg",
+    "photo": "/photos/gaza/omar-hayek.jpg",
     "source": "https://www.msf.org/remembering-our-colleagues-killed-gaza",
     "conflict": "gaza"
   },
@@ -821,7 +821,7 @@
     "gender": "male",
     "dateOfDeath": "2025-07-03",
     "location": "Al-Mawasi, Gaza (MSF hygienist)",
-    "photo": "https://www.doctorswithoutborders.org/sites/default/files/styles/standout_mbt_553_519/public/MSB238250.png",
+    "photo": "/photos/gaza/abdullah-hammad.jpg",
     "source": "https://www.msf.org/remembering-our-colleagues-killed-gaza",
     "conflict": "gaza"
   },
@@ -849,7 +849,7 @@
     "gender": "male",
     "dateOfDeath": "2024-04-01",
     "location": "Deir al-Balah, Gaza (World Central Kitchen aid worker)",
-    "photo": "https://media.npr.org/assets/img/2024/04/03/john-chapman_slide-4ce1a633a2e77f7d002a20831b9fdca41bb44000.jpg",
+    "photo": "/photos/gaza/john-chapman.jpg",
     "source": "https://en.wikipedia.org/wiki/World_Central_Kitchen_aid_convoy_attack",
     "conflict": "gaza"
   },
@@ -877,7 +877,7 @@
     "gender": "female",
     "dateOfDeath": "2024-04-01",
     "location": "Deir al-Balah, Gaza (World Central Kitchen aid worker)",
-    "photo": "https://media.npr.org/assets/img/2024/04/03/mic04926_slide-3baa4ef5edb8e0414cd06d514821013ce4b278e3.jpg",
+    "photo": "/photos/gaza/lalzawmi-frankcom.jpg",
     "source": "https://en.wikipedia.org/wiki/World_Central_Kitchen_aid_convoy_attack",
     "conflict": "gaza"
   },
@@ -1003,7 +1003,7 @@
     "gender": "male",
     "dateOfDeath": "2025-05-01",
     "location": "Gaza (MSF staff)",
-    "photo": "https://www.doctorswithoutborders.org/sites/default/files/styles/standout_mbt_553_519/public/image_base_media/2025/10/MSB249183.jpg",
+    "photo": "/photos/gaza/abed-el-hameed-qaradaya.jpg",
     "source": "https://www.msf.org/remembering-our-colleagues-killed-gaza",
     "conflict": "gaza"
   },
@@ -1017,7 +1017,7 @@
     "gender": "female",
     "dateOfDeath": "2023-10-07",
     "location": "Kibbutz Nir Oz — Kidnapped with sons Ariel (4) and Kfir (10 months), confirmed killed in captivity",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Bibas_family_1.jpg",
+    "photo": "/photos/gaza/shiri-bibas.jpg",
     "source": "https://en.wikipedia.org/wiki/Kidnapping_of_the_Bibas_family",
     "conflict": "gaza"
   },
@@ -1031,7 +1031,7 @@
     "gender": "male",
     "dateOfDeath": "2023-10-07",
     "location": "Kibbutz Nir Oz — Kidnapped with mother and brother, confirmed murdered in captivity",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Bibas_family_1.jpg",
+    "photo": "/photos/gaza/ariel-bibas.jpg",
     "source": "https://en.wikipedia.org/wiki/Kidnapping_of_the_Bibas_family",
     "conflict": "gaza"
   },
@@ -1045,7 +1045,7 @@
     "gender": "male",
     "dateOfDeath": "2023-10-07",
     "location": "Kibbutz Nir Oz — Youngest hostage at 10 months, confirmed murdered in captivity",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Bibas_family_1.jpg",
+    "photo": "/photos/gaza/kfir-bibas.jpg",
     "source": "https://en.wikipedia.org/wiki/Kidnapping_of_the_Bibas_family",
     "conflict": "gaza"
   },
@@ -1073,7 +1073,7 @@
     "gender": "male",
     "dateOfDeath": "2023-10-25",
     "location": "Nuseirat, Gaza — Son of Wael Dahdouh, killed in airstrike",
-    "photo": "https://www.aljazeera.com/wp-content/uploads/2023/10/%D9%85%D8%AD%D9%85%D9%88%D8%AF-%D8%A7%D9%84%D8%AF%D8%AD%D8%AF%D9%88%D8%AD-%D8%B4%D9%87%D9%8A%D8%AF-copy-1698336549.jpg",
+    "photo": "/photos/gaza/mahmoud-al-dahdouh.jpg",
     "source": "https://www.cnn.com/2023/10/25/middleeast/al-jazeera-journalists-family-killed-in-gaza-strike-says-al-jazeera/index.html",
     "conflict": "gaza"
   },
@@ -1115,7 +1115,7 @@
     "gender": "male",
     "dateOfDeath": "2024-03-04",
     "location": "Northern Gaza — Boy with cerebral palsy who died from starvation during blockade-induced famine",
-    "photo": "https://cdnuploads.aa.com.tr/uploads/Contents/2024/03/04/thumbs_b_c_18ed7565df51aabca99595297c8e67ef.jpg?v=203206",
+    "photo": "/photos/gaza/yazan-al-kafarneh.jpg",
     "source": "https://en.wikipedia.org/wiki/Death_of_Yazan_al-Kafarneh",
     "conflict": "gaza"
   },
@@ -1129,7 +1129,7 @@
     "gender": "male",
     "dateOfDeath": "2023-11-12",
     "location": "Gaza City — Nephrologist at Al-Shifa Hospital, killed in strike on parents' home",
-    "photo": "https://frontlinedefenders.org/sites/default/files/hammam_alloh.jpg",
+    "photo": "/photos/gaza/hammam-alloh.jpg",
     "source": "https://www.npr.org/2023/11/21/1214529402/remembering-gazan-dr-hammam-alloh-killed-by-an-israeli-airstrike",
     "conflict": "gaza"
   },
@@ -1143,7 +1143,7 @@
     "gender": "male",
     "dateOfDeath": "2023-10-23",
     "location": "Gaza — Professor and dean of Islamic University, killed with wife and daughters",
-    "photo": "https://gufsjp.org/wp-content/uploads/2024/04/ibrahim-hussein-al-astal-poster.jpg",
+    "photo": "/photos/gaza/ibrahim-al-astal.jpg",
     "source": "https://al-fanarmedia.org/2024/10/grim-anniversary-remembering-palestinian-academics-killed-in-gaza-war/",
     "conflict": "gaza"
   },
@@ -1185,7 +1185,7 @@
     "gender": "male",
     "dateOfDeath": "2024-01-07",
     "location": "Khan Younis — Freelance journalist killed alongside Hamza al-Dahdouh",
-    "photo": "https://stopmurderingjournalists.com/storage/mgGApVAerASckO8hGuyO6aE88jznqUJM3bBiwm6y.png",
+    "photo": "/photos/gaza/mustafa-thuraya.jpg",
     "source": "https://www.aljazeera.com/news/2024/1/7/hamza-son-of-al-jazeeras-wael-dahdouh-killed-in-israeli-attack-in-gaza",
     "conflict": "gaza"
   },
@@ -1199,7 +1199,7 @@
     "gender": "male",
     "dateOfDeath": "2023-10-13",
     "location": "Alma al-Shaab, South Lebanon — Reuters videographer killed by Israeli strike",
-    "photo": "https://static.euronews.com/articles/stories/07/96/76/84/1440x810_cmsv2_1467fbfd-d547-5095-8186-3fd1cabf4f30-7967684.jpg",
+    "photo": "/photos/gaza/issam-abdallah.jpg",
     "source": "https://en.wikipedia.org/wiki/Killing_of_Issam_Abdallah",
     "conflict": "gaza"
   },
@@ -1227,7 +1227,7 @@
     "gender": "female",
     "dateOfDeath": "2022-05-11",
     "location": "Jenin, West Bank — Al Jazeera journalist shot and killed by Israeli forces during raid coverage",
-    "photo": "https://www.aljazeera.com/wp-content/uploads/2022/09/000_329V4NM.jpg",
+    "photo": "/photos/gaza/shireen-abu-akleh.jpg",
     "source": "https://www.aljazeera.com/news/2024/5/11/on-second-anniversary-of-abu-akleh-death-press-advocates-push-for-justice",
     "conflict": "gaza"
   },
@@ -1241,7 +1241,7 @@
     "gender": "male",
     "dateOfDeath": "2023-10-09",
     "location": "Gaza — Journalist, Khabar News Agency, killed in airstrike",
-    "photo": "https://ourgaza.com/_astro/hishamAl-Nawajha__1.Bt13sW7V_Z10xdyF.webp",
+    "photo": "/photos/gaza/hisham-al-nawajah.jpg",
     "source": "https://cpj.org/2023/10/journalist-casualties-in-the-israel-gaza-conflict/",
     "conflict": "gaza"
   },
@@ -1339,7 +1339,7 @@
     "gender": "male",
     "dateOfDeath": "2024-02-01",
     "location": "Gaza — Journalist killed in airstrike",
-    "photo": "https://www.aljazeera.com/wp-content/uploads/2025/04/488885348_1046126611035569_2010443561536431857_n-1744039668.jpg",
+    "photo": "/photos/gaza/hilmi-al-faqaawi.jpg",
     "source": "https://cpj.org/2023/10/journalist-casualties-in-the-israel-gaza-conflict/",
     "conflict": "gaza"
   },
@@ -1381,7 +1381,7 @@
     "gender": "male",
     "dateOfDeath": "2024-01-01",
     "location": "Gaza — Journalist killed in airstrike",
-    "photo": "https://stopmurderingjournalists.com/storage/cEiyv7fXahCZxSjbKZa5mjgeix7OY7us1SkgWjOi.png",
+    "photo": "/photos/gaza/moamen-aliwa.jpg",
     "source": "https://cpj.org/2023/10/journalist-casualties-in-the-israel-gaza-conflict/",
     "conflict": "gaza"
   },
@@ -1437,7 +1437,7 @@
     "gender": "female",
     "dateOfDeath": "2025-08-25",
     "location": "Nasser Hospital, Khan Younis — Freelance journalist for The Independent and AP",
-    "photo": "https://www.aljazeera.com/wp-content/uploads/2025/08/ap_68add6f26e3ad-1756223218.jpg",
+    "photo": "/photos/gaza/mariam-abu-daqqa.jpg",
     "source": "https://www.aljazeera.com/news/2025/8/11/here-are-the-names-of-the-journalists-israel-killed-in-gaza",
     "conflict": "gaza"
   },
@@ -1465,7 +1465,7 @@
     "gender": "male",
     "dateOfDeath": "2025-08-25",
     "location": "Nasser Hospital, Khan Younis — NBC correspondent",
-    "photo": "https://www.aljazeera.com/wp-content/uploads/2025/08/afp_68add8d14053-1756223697.jpg",
+    "photo": "/photos/gaza/moaz-abu-taha.jpg",
     "source": "https://www.aljazeera.com/news/2025/8/11/here-are-the-names-of-the-journalists-israel-killed-in-gaza",
     "conflict": "gaza"
   },
@@ -1479,7 +1479,7 @@
     "gender": "male",
     "dateOfDeath": "2025-08-25",
     "location": "Nasser Hospital, Khan Younis — Journalist killed in strike on hospital",
-    "photo": "https://www.aljazeera.com/wp-content/uploads/2025/08/reuters_68add56d-1756222829.jpg",
+    "photo": "/photos/gaza/ahmed-abu-aziz.jpg",
     "source": "https://www.aljazeera.com/news/2025/8/11/here-are-the-names-of-the-journalists-israel-killed-in-gaza",
     "conflict": "gaza"
   },
@@ -1493,7 +1493,7 @@
     "gender": "male",
     "dateOfDeath": "2025-08-11",
     "location": "Al-Shifa Hospital, Gaza City — Al Jazeera correspondent, killed in targeted strike",
-    "photo": "https://www.aljazeera.com/wp-content/uploads/2025/08/482087696_122115338210824490_8377497112502134896_n-1-1754891094.jpg",
+    "photo": "/photos/gaza/anas-al-sharif.jpg",
     "source": "https://www.aljazeera.com/news/2025/8/11/here-are-the-names-of-the-journalists-israel-killed-in-gaza",
     "conflict": "gaza"
   },
@@ -1507,7 +1507,7 @@
     "gender": "male",
     "dateOfDeath": "2025-08-11",
     "location": "Al-Shifa Hospital, Gaza City — Al Jazeera correspondent, killed alongside Anas al-Sharif",
-    "photo": "https://www.aljazeera.com/wp-content/uploads/2025/08/524344992_122094082220964439_4912362907669017257_n-1-1754892225.jpg",
+    "photo": "/photos/gaza/mohammed-qreiqeh.jpg",
     "source": "https://www.aljazeera.com/news/2025/8/11/here-are-the-names-of-the-journalists-israel-killed-in-gaza",
     "conflict": "gaza"
   },
@@ -1521,7 +1521,7 @@
     "gender": "male",
     "dateOfDeath": "2025-08-11",
     "location": "Al-Shifa Hospital, Gaza City — Al Jazeera camera operator, killed in targeted strike",
-    "photo": "https://www.aljazeera.com/wp-content/uploads/2025/08/530248263_2275904012829946_3593356327141700856_n-1-1754893969.jpg",
+    "photo": "/photos/gaza/ibrahim-zaher.jpg",
     "source": "https://www.aljazeera.com/news/2025/8/11/here-are-the-names-of-the-journalists-israel-killed-in-gaza",
     "conflict": "gaza"
   },
@@ -1535,7 +1535,7 @@
     "gender": "male",
     "dateOfDeath": "2025-08-11",
     "location": "Al-Shifa Hospital, Gaza City — Al Jazeera camera operator, killed in targeted strike",
-    "photo": "https://www.aljazeera.com/wp-content/uploads/2025/08/GyB1vl8X0AADPpb-1-1754893981.jpg",
+    "photo": "/photos/gaza/mohammed-noufal.jpg",
     "source": "https://www.aljazeera.com/news/2025/8/11/here-are-the-names-of-the-journalists-israel-killed-in-gaza",
     "conflict": "gaza"
   },
@@ -1549,7 +1549,7 @@
     "gender": "male",
     "dateOfDeath": "2024-11-01",
     "location": "Northern Gaza — Palestine TV journalist killed while filming food distribution",
-    "photo": "https://manassa.news/sites/default/files/styles/lead_image_small/public/photobank/2025/33ab8270-1092-4bd9-b450-d69479e9ccc0.jpg.webp?itok=S4pzCM34",
+    "photo": "/photos/gaza/khaled-al-madhoun.jpg",
     "source": "https://rsf.org/en/rsf-s-2024-round-journalism-suffers-exorbitant-human-cost-due-conflicts-and-repressive-regimes",
     "conflict": "gaza"
   },
@@ -1563,7 +1563,7 @@
     "gender": "male",
     "dateOfDeath": "2023-11-21",
     "location": "Al-Awda Hospital, Northern Gaza — MSF physician killed when hospital bombed",
-    "photo": "https://www.doctorswithoutborders.org/sites/default/files/styles/standout_mbt_553_519/public/Mahmoud%20Abu%20Nujaila_0.png",
+    "photo": "/photos/gaza/mahmoud-abu-nujaila.jpg",
     "source": "https://www.doctorswithoutborders.org/latest/remembering-our-colleagues-killed-gaza",
     "conflict": "gaza"
   },
@@ -1577,7 +1577,7 @@
     "gender": "male",
     "dateOfDeath": "2023-11-21",
     "location": "Al-Awda Hospital, Northern Gaza — MSF doctor killed alongside Dr. Abu Nujaila",
-    "photo": "https://www.doctorswithoutborders.org/sites/default/files/styles/standout_mbt_553_519/public/Ahmad%20Al%20Sahar_0.png",
+    "photo": "/photos/gaza/ahmad-al-sahar.jpg",
     "source": "https://www.doctorswithoutborders.org/latest/remembering-our-colleagues-killed-gaza",
     "conflict": "gaza"
   },
@@ -1591,7 +1591,7 @@
     "gender": "male",
     "dateOfDeath": "2023-11-21",
     "location": "Al-Awda Hospital, Northern Gaza — Doctor killed when upper floors bombed",
-    "photo": "https://www.doctorswithoutborders.org/sites/default/files/styles/standout_mbt_553_519/public/Alaa%20Al%20Shawa_0.png",
+    "photo": "/photos/gaza/ziad-al-tatari.jpg",
     "source": "https://www.doctorswithoutborders.org/latest/remembering-our-colleagues-killed-gaza",
     "conflict": "gaza"
   },
@@ -1619,7 +1619,7 @@
     "gender": "male",
     "dateOfDeath": "2023-11-17",
     "location": "Gaza — Internal medicine physician at Al-Shifa Hospital and Gaza University professor",
-    "photo": "https://gufsjp.org/wp-content/uploads/2024/04/rafet-lobad-poster.jpg",
+    "photo": "/photos/gaza/rafet-lobad.jpg",
     "source": "https://gufsjp.org/fact-sheet-scholars-killed/",
     "conflict": "gaza"
   },
@@ -1661,7 +1661,7 @@
     "gender": "female",
     "dateOfDeath": "2024-10-01",
     "location": "Khan Younis — MSF UK board trustee, killed in Israeli airstrike",
-    "photo": "https://www.doctorswithoutborders.org/sites/default/files/styles/standout_mbt_553_519/public/Reem%20%282%29.png",
+    "photo": "/photos/gaza/reem-abu-lebdeh.jpg",
     "source": "https://en.wikipedia.org/wiki/Killing_of_health_workers_in_the_Gaza_war",
     "conflict": "gaza"
   },
@@ -1675,7 +1675,7 @@
     "gender": "male",
     "dateOfDeath": "2023-11-06",
     "location": "Al-Shati Refugee Camp — MSF laboratory technician killed when building collapsed in bombing",
-    "photo": "https://www.doctorswithoutborders.org/sites/default/files/styles/standout_mbt_553_519/public/Mohammed%20Al%20Ahel_0.png",
+    "photo": "/photos/gaza/mohammed-al-ahel.jpg",
     "source": "https://www.msf.org/remembering-our-colleagues-killed-gaza",
     "conflict": "gaza"
   },
@@ -1703,7 +1703,7 @@
     "gender": "female",
     "dateOfDeath": "2023-12-01",
     "location": "Gaza — Physics professor, Islamic University of Gaza, killed with her children in airstrike",
-    "photo": "https://gufsjp.org/wp-content/uploads/2024/04/khitam-al-wasifi-poster.jpg",
+    "photo": "/photos/gaza/khitam-al-wasifi.jpg",
     "source": "https://gufsjp.org/fact-sheet-scholars-killed/",
     "conflict": "gaza"
   },
@@ -1717,7 +1717,7 @@
     "gender": "male",
     "dateOfDeath": "2023-10-15",
     "location": "Gaza — Dean of Faculty of Medicine, Islamic University of Gaza, infertility specialist",
-    "photo": "https://gufsjp.org/wp-content/uploads/2024/04/omar-saleh-farwana-poster.jpg",
+    "photo": "/photos/gaza/omar-saleh-farwana.jpg",
     "source": "https://gufsjp.org/fact-sheet-scholars-killed/",
     "conflict": "gaza"
   },
@@ -1731,7 +1731,7 @@
     "gender": "male",
     "dateOfDeath": "2023-11-10",
     "location": "Gaza — Media/Journalism professor, Al-Aqsa University",
-    "photo": "https://gufsjp.org/wp-content/uploads/2024/04/adham-hassouna-poster.jpg",
+    "photo": "/photos/gaza/adham-hassouna.jpg",
     "source": "https://gufsjp.org/fact-sheet-scholars-killed/",
     "conflict": "gaza"
   },
@@ -1745,7 +1745,7 @@
     "gender": "male",
     "dateOfDeath": "2023-11-10",
     "location": "Gaza — Multimedia Studies professor, Al-Aqsa University",
-    "photo": "https://gufsjp.org/wp-content/uploads/2024/04/ahmed-mahmoud-al-qara-poster.jpg",
+    "photo": "/photos/gaza/ahmed-mahmoud-al-qara.jpg",
     "source": "https://gufsjp.org/fact-sheet-scholars-killed/",
     "conflict": "gaza"
   },
@@ -1759,7 +1759,7 @@
     "gender": "female",
     "dateOfDeath": "2023-10-28",
     "location": "Gaza — Fine Arts/Graphic Design professor, Al-Aqsa University",
-    "photo": "https://gufsjp.org/wp-content/uploads/2024/04/nesma-abu-shaira-poster.jpg",
+    "photo": "/photos/gaza/nesma-abu-shaira.jpg",
     "source": "https://gufsjp.org/fact-sheet-scholars-killed/",
     "conflict": "gaza"
   },
@@ -1773,7 +1773,7 @@
     "gender": "male",
     "dateOfDeath": "2024-01-07",
     "location": "Gaza — Geography Department Chair, Al-Aqsa University",
-    "photo": "https://gufsjp.org/wp-content/uploads/2024/04/abdel-nasser-al-saqqa-poster.jpg",
+    "photo": "/photos/gaza/abdel-nasser-al-saqqa.jpg",
     "source": "https://gufsjp.org/fact-sheet-scholars-killed/",
     "conflict": "gaza"
   },
@@ -1787,7 +1787,7 @@
     "gender": "male",
     "dateOfDeath": "2024-01-23",
     "location": "Gaza — Pioneer in mental health, Psychology professor at Al-Aqsa University, killed by sniper",
-    "photo": "https://gufsjp.org/wp-content/uploads/2024/04/fadel-abu-hein-poster.jpg",
+    "photo": "/photos/gaza/fadel-abu-hein.jpg",
     "source": "https://al-fanarmedia.org/2024/10/grim-anniversary-remembering-palestinian-academics-killed-in-gaza-war/",
     "conflict": "gaza"
   },
@@ -1801,7 +1801,7 @@
     "gender": "male",
     "dateOfDeath": "2023-11-20",
     "location": "Gaza — Medical Laboratory Sciences professor, Al-Aqsa University",
-    "photo": "https://gufsjp.org/wp-content/uploads/2024/04/nidal-qudura-poster.jpg",
+    "photo": "/photos/gaza/nidal-qudura.jpg",
     "source": "https://gufsjp.org/fact-sheet-scholars-killed/",
     "conflict": "gaza"
   },
@@ -1815,7 +1815,7 @@
     "gender": "male",
     "dateOfDeath": "2023-10-19",
     "location": "Gaza — Research/History professor, Islamic University of Gaza",
-    "photo": "https://gufsjp.org/wp-content/uploads/2024/04/islam-haboush-poster.jpg",
+    "photo": "/photos/gaza/islam-suleiman-haboush.jpg",
     "source": "https://gufsjp.org/fact-sheet-scholars-killed/",
     "conflict": "gaza"
   },
@@ -1829,7 +1829,7 @@
     "gender": "male",
     "dateOfDeath": "2023-10-24",
     "location": "Gaza — Hebrew Language professor, Islamic University of Gaza",
-    "photo": "https://gufsjp.org/wp-content/uploads/2024/04/nahed-al-rafati-poster.jpg",
+    "photo": "/photos/gaza/nahed-al-rafati.jpg",
     "source": "https://gufsjp.org/fact-sheet-scholars-killed/",
     "conflict": "gaza"
   },
@@ -1843,7 +1843,7 @@
     "gender": "male",
     "dateOfDeath": "2023-11-05",
     "location": "Gaza — Dentistry professor, Al-Azhar University of Gaza",
-    "photo": "https://gufsjp.org/wp-content/uploads/2024/04/dr.-amin-al-bahtiti-poster.jpg",
+    "photo": "/photos/gaza/amin-al-bahtiti.jpg",
     "source": "https://gufsjp.org/fact-sheet-scholars-killed/",
     "conflict": "gaza"
   },
@@ -1857,7 +1857,7 @@
     "gender": "female",
     "dateOfDeath": "2023-10-11",
     "location": "Gaza — Obstetrics/Gynecology professor, Islamic University of Gaza",
-    "photo": "https://gufsjp.org/wp-content/uploads/2024/04/sirin-al-attar-poster.jpg",
+    "photo": "/photos/gaza/sirin-al-attar.jpg",
     "source": "https://gufsjp.org/fact-sheet-scholars-killed/",
     "conflict": "gaza"
   },
@@ -1871,7 +1871,7 @@
     "gender": "female",
     "dateOfDeath": "2023-10-19",
     "location": "Gaza — Faculty of Education professor, Islamic University of Gaza",
-    "photo": "https://gufsjp.org/wp-content/uploads/2024/04/jamila-al-shanti-poster.jpg",
+    "photo": "/photos/gaza/jamila-al-shanti.jpg",
     "source": "https://gufsjp.org/fact-sheet-scholars-killed/",
     "conflict": "gaza"
   },
@@ -1885,7 +1885,7 @@
     "gender": "male",
     "dateOfDeath": "2023-12-07",
     "location": "Gaza — Faculty of Education professor, Islamic University of Gaza",
-    "photo": "https://gufsjp.org/wp-content/uploads/2024/04/sherif-al-asali-poster.jpg",
+    "photo": "/photos/gaza/sherif-al-asali.jpg",
     "source": "https://gufsjp.org/fact-sheet-scholars-killed/",
     "conflict": "gaza"
   },
@@ -1899,7 +1899,7 @@
     "gender": "male",
     "dateOfDeath": "2023-12-12",
     "location": "Gaza — Dean of College of Media/Internet Technology, University of Palestine",
-    "photo": "https://gufsjp.org/wp-content/uploads/2024/04/ahmad-hamdi-abo-absa-poster.jpg",
+    "photo": "/photos/gaza/ahmad-hamdi-abo-absa.jpg",
     "source": "https://gufsjp.org/fact-sheet-scholars-killed/",
     "conflict": "gaza"
   },
@@ -1913,7 +1913,7 @@
     "gender": "male",
     "dateOfDeath": "2023-12-10",
     "location": "Gaza — Psychology/Rehabilitation professor, University College of Applied Sciences",
-    "photo": "https://gufsjp.org/wp-content/uploads/2024/04/shaher-yusuf-yaghi-poster.jpg",
+    "photo": "/photos/gaza/shaher-yusuf-yaghi.jpg",
     "source": "https://gufsjp.org/fact-sheet-scholars-killed/",
     "conflict": "gaza"
   },
@@ -1927,7 +1927,7 @@
     "gender": "male",
     "dateOfDeath": "2023-12-11",
     "location": "Gaza — Faculty of Law/Public Law professor, Gaza University",
-    "photo": "https://gufsjp.org/wp-content/uploads/2024/04/hazem-al-jamali-poster.jpg",
+    "photo": "/photos/gaza/hazem-al-jamali.jpg",
     "source": "https://gufsjp.org/fact-sheet-scholars-killed/",
     "conflict": "gaza"
   },
@@ -1941,7 +1941,7 @@
     "gender": "male",
     "dateOfDeath": "2023-10-29",
     "location": "Gaza — Technology Incubator Director, University College of Applied Sciences",
-    "photo": "https://gufsjp.org/wp-content/uploads/2024/04/tareq-thabet-poster.jpg",
+    "photo": "/photos/gaza/tareq-thabet.jpg",
     "source": "https://gufsjp.org/fact-sheet-scholars-killed/",
     "conflict": "gaza"
   },
@@ -1955,7 +1955,7 @@
     "gender": "female",
     "dateOfDeath": "2023-12-07",
     "location": "Gaza — Librarian/Project Manager, Edward Said Public Library",
-    "photo": "https://gufsjp.org/wp-content/uploads/2024/04/doaa-al-masri-poster.jpg",
+    "photo": "/photos/gaza/doaa-ahmed-al-masri.jpg",
     "source": "https://gufsjp.org/fact-sheet-scholars-killed/",
     "conflict": "gaza"
   },
@@ -1969,7 +1969,7 @@
     "gender": "male",
     "dateOfDeath": "2023-10-30",
     "location": "Gaza — English professor, Palestinian Ministry of Higher Education",
-    "photo": "https://gufsjp.org/wp-content/uploads/2024/04/khalil-abu-yahya-poster.jpg",
+    "photo": "/photos/gaza/khalil-abu-yahia.jpg",
     "source": "https://gufsjp.org/fact-sheet-scholars-killed/",
     "conflict": "gaza"
   },
@@ -1983,7 +1983,7 @@
     "gender": "male",
     "dateOfDeath": "2023-12-05",
     "location": "Gaza — Islamic University remote instructor",
-    "photo": "https://gufsjp.org/wp-content/uploads/2024/04/ismail-abu-saada-poster.jpg",
+    "photo": "/photos/gaza/ismail-abu-saada.jpg",
     "source": "https://gufsjp.org/fact-sheet-scholars-killed/",
     "conflict": "gaza"
   },
@@ -2151,7 +2151,7 @@
     "gender": "male",
     "dateOfDeath": "2023-10-07",
     "location": "Sha'ar HaNegev — Head of Sha'ar HaNegev Regional Council, killed in firefight with militants",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/4/46/Ofir_Libstein_in_Sderot%2C_August_2022_%28ABG_5177%29_%28cropped%29.jpeg",
+    "photo": "/photos/gaza/ofir-libstein.jpg",
     "source": "https://en.wikipedia.org/wiki/October_7_attacks",
     "conflict": "gaza"
   },
@@ -2347,7 +2347,7 @@
     "gender": "male",
     "dateOfDeath": "2023-10-07",
     "location": "Gaza border — IDF soldier killed Oct 7, body held hostage in Gaza",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/9/94/Itay_Chen.jpg",
+    "photo": "/photos/gaza/itay-chen.jpg",
     "source": "https://en.wikipedia.org/wiki/List_of_Gaza_war_hostages",
     "conflict": "gaza"
   },
