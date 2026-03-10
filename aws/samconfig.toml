@@ -1,0 +1,11 @@
+version = 0.1
+
+[default.deploy.parameters]
+stack_name = "war-victims-reports"
+resolve_s3 = true
+s3_prefix = "war-victims-reports"
+region = "ap-northeast-1"
+profile = "binky"
+confirm_changeset = false
+capabilities = "CAPABILITY_IAM"
+parameter_overrides = "AllowedOrigin=\"https://www.war-victims.info\""

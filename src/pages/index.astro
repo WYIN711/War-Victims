@@ -1,0 +1,49 @@
+---
+import Layout from '../layouts/Layout.astro';
+import ConflictCard from '../components/ConflictCard.astro';
+import ContentWarning from '../components/ContentWarning.astro';
+import SearchDialog from '../components/SearchDialog.astro';
+import { getConflicts } from '../lib/data';
+
+const conflicts = getConflicts();
+---
+
+<Layout title="Names of War Victims">
+  <div class="max-w-[1060px] mx-auto px-6 py-12">
+    <!-- Hero -->
+    <section class="text-center mb-12">
+      <h1 class="font-serif text-4xl md:text-5xl text-primary mb-5">
+        Names of War Victims
+      </h1>
+      <p class="text-muted max-w-2xl mx-auto text-base leading-relaxed font-light">
+        A memorial for lives lost in military conflicts around the world.
+        This site takes no side — it exists so that every victim,
+        regardless of nationality or allegiance, is not forgotten.
+      </p>
+      <p class="text-dim max-w-xl mx-auto text-[13px] leading-relaxed font-light mt-3">
+        Our records are drawn from public sources and may be incomplete or contain errors.
+        If you notice a mistake or a missing name, please
+        <a href="/report" class="text-accent-warm hover:text-accent underline underline-offset-2">let us know</a>.
+      </p>
+    </section>
+
+    <ContentWarning />
+
+    <SearchDialog />
+
+    <!-- Conflict Cards -->
+    <section>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
+        {conflicts.map((conflict) => (
+          <ConflictCard
+            slug={conflict.slug}
+            name={conflict.name}
+            description={conflict.description}
+            dateRange={conflict.dateRange}
+            region={conflict.region}
+          />
+        ))}
+      </div>
+    </section>
+  </div>
+</Layout>

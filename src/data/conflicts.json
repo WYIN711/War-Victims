@@ -1,0 +1,23 @@
+[
+  {
+    "slug": "iran",
+    "name": "Iran — US/Israel Conflict",
+    "description": "The direct military confrontation between Israel and Iran, beginning with the Israeli strike on the Iranian consulate in Damascus (April 2024), escalating through the Twelve-Day War (June 2025) and the US-Israel joint strikes on Iran (February–March 2026). Estimated total casualties exceed 1,200. This memorial currently documents 192 individually verified victims including Iranian, Israeli, American, and other casualties — our records are incomplete and we continue to add names as verified information becomes available.",
+    "dateRange": "2024 - Present",
+    "region": "Middle East"
+  },
+  {
+    "slug": "gaza",
+    "name": "Gaza Conflict",
+    "description": "The armed conflict in the Gaza Strip and surrounding areas, escalating dramatically after the October 7, 2023 attack on Israel. Estimated over 72,000 killed in Gaza including 20,000+ children; 1,195 killed in the October 7 attack. This memorial documents over 60,000 names from available records — a significant but still incomplete account of the total loss.",
+    "dateRange": "2023 - Present",
+    "region": "Middle East"
+  },
+  {
+    "slug": "russia-ukraine",
+    "name": "Russia-Ukraine Conflict",
+    "description": "The armed conflict between Russia and Ukraine, which escalated into a full-scale war in February 2022. Over 55,000 verified civilian casualties reported by OHCHR; over 200,000 Russian military deaths verified by Mediazona/BBC Russian. This memorial currently documents over 12,800 individually named victims from both sides — our records cover a fraction of the true toll, and we continue to update as verified data becomes available.",
+    "dateRange": "2022 - Present",
+    "region": "Eastern Europe"
+  }
+]

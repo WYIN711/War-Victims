@@ -1,0 +1,41 @@
+---
+const currentPath = Astro.url.pathname;
+---
+
+<header class="bg-white border-b border-border-light">
+  <div class="max-w-[1060px] mx-auto px-6 py-5 flex items-center justify-between">
+    <a href="/" class="flex items-center gap-3 hover:opacity-80 transition-opacity">
+      <img src="/favicon.png" alt="" class="w-5 h-5" />
+      <span class="font-serif text-lg text-primary">Names of War Victims</span>
+    </a>
+    <nav class="flex items-center gap-8">
+      <a
+        href="/"
+        class:list={[
+          'text-sm transition-colors font-light',
+          currentPath === '/' ? 'text-accent-warm' : 'text-muted hover:text-accent-warm',
+        ]}
+      >
+        Home
+      </a>
+      <a
+        href="/about"
+        class:list={[
+          'text-sm transition-colors font-light',
+          currentPath === '/about/' || currentPath === '/about' ? 'text-accent-warm' : 'text-muted hover:text-accent-warm',
+        ]}
+      >
+        About
+      </a>
+      <a
+        href="/report"
+        class:list={[
+          'text-sm transition-colors font-light',
+          currentPath === '/report/' || currentPath === '/report' ? 'text-accent-warm' : 'text-muted hover:text-accent-warm',
+        ]}
+      >
+        Report
+      </a>
+    </nav>
+  </div>
+</header>

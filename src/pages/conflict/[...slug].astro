@@ -1,0 +1,135 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import VictimCard from '../../components/VictimCard.astro';
+import Pagination from '../../components/Pagination.astro';
+import { getConflicts, getVictimsByConflict } from '../../lib/data';
+import type { Conflict, Victim } from '../../lib/data';
+
+export function getStaticPaths() {
+  const pageSize = 50;
+  const conflicts = getConflicts();
+
+  return conflicts.flatMap((conflict) => {
+    const victims = getVictimsByConflict(conflict.slug);
+    const totalPages = Math.max(1, Math.ceil(victims.length / pageSize));
+
+    return Array.from({ length: totalPages }, (_, i) => ({
+      params: { slug: i === 0 ? conflict.slug : `${conflict.slug}/${i + 1}` },
+      props: {
+        conflict,
+        victims: victims.slice(i * pageSize, (i + 1) * pageSize),
+        currentPage: i + 1,
+        totalPages,
+        totalCount: victims.length,
+      },
+    }));
+  });
+}
+
+interface Props {
+  conflict: Conflict;
+  victims: Victim[];
+  currentPage: number;
+  totalPages: number;
+  totalCount: number;
+}
+
+const { conflict, victims, currentPage, totalPages, totalCount } = Astro.props;
+
+---
+
+<Layout title={`${conflict.name} — Names of War Victims`} description={conflict.description}>
+  <div class="max-w-[1060px] mx-auto my-8">
+    <div class="px-6">
+      <a href="/" class="inline-flex items-center text-sm text-dim hover:text-accent-warm transition-colors mb-6 font-light">
+        &larr; Back to all conflicts
+      </a>
+    </div>
+
+    <div class="bg-white border border-border-light rounded">
+      <!-- Conflict header -->
+      <header class="px-8 pt-6 pb-6 border-b border-border-light">
+        <span class="text-[11px] text-dim uppercase tracking-widest mb-2 block">
+          {conflict.region}
+        </span>
+        <h1 class="font-serif text-3xl md:text-4xl text-primary mb-4">
+          {conflict.name}
+        </h1>
+        <p class="text-muted text-[15px] font-light max-w-2xl leading-relaxed">{conflict.description}</p>
+        <p class="text-xs text-dim mt-3">{conflict.dateRange}</p>
+      </header>
+
+      <!-- Statistics -->
+      <div class="border-b border-border-light text-center py-5">
+        <span class="font-serif text-3xl text-primary block">{totalCount.toLocaleString()}</span>
+        <span class="text-[11px] text-dim uppercase tracking-wider">Documented Records</span>
+      </div>
+
+      <!-- Search -->
+      <div class="px-6 py-4 border-b border-border-light">
+        <div class="relative">
+          <svg class="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-dim" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z"/>
+          </svg>
+          <input
+            type="text"
+            id="name-search"
+            placeholder="Search by name..."
+            class="w-full pl-10 pr-4 py-2.5 text-sm font-light text-primary bg-[#faf9f7] border border-border-light rounded focus:outline-none focus:border-accent-warm/50 transition-colors placeholder:text-dim/60"
+          />
+          <span id="search-count" class="absolute right-3 top-1/2 -translate-y-1/2 text-xs text-dim hidden"></span>
+        </div>
+      </div>
+
+      <!-- Victim grid -->
+      <div id="victim-grid" class="grid md:grid-cols-2" style="gap: 1px; background: #eae6e1;">
+        {victims.map((victim) => (
+          <VictimCard victim={victim} />
+        ))}
+      </div>
+
+      {victims.length === 0 && (
+        <p class="text-center text-dim py-12">No records found for this conflict.</p>
+      )}
+    </div>
+
+    <Pagination
+      currentPage={currentPage}
+      totalPages={totalPages}
+      baseUrl={`/conflict/${conflict.slug}`}
+    />
+  </div>
+
+  <script is:inline>
+    function initSearch() {
+      const input = document.getElementById('name-search');
+      const grid = document.getElementById('victim-grid');
+      const countEl = document.getElementById('search-count');
+      if (!input || !grid) return;
+      const cards = Array.from(grid.querySelectorAll('article'));
+      if (!cards.length) return;
+
+      input.addEventListener('input', () => {
+        const q = input.value.trim().toLowerCase();
+        if (!q) {
+          cards.forEach(c => c.style.display = '');
+          countEl.classList.add('hidden');
+          return;
+        }
+        let shown = 0;
+        cards.forEach(c => {
+          const name = (c.querySelector('h3')?.textContent || '').toLowerCase();
+          const orig = c.querySelector('h3 + p');
+          const origText = orig ? orig.textContent.toLowerCase() : '';
+          const match = name.includes(q) || origText.includes(q);
+          c.style.display = match ? '' : 'none';
+          if (match) shown++;
+        });
+        countEl.textContent = shown + ' / ' + cards.length;
+        countEl.classList.remove('hidden');
+      });
+    }
+    initSearch();
+    document.addEventListener('astro:after-swap', initSearch);
+  </script>
+</Layout>

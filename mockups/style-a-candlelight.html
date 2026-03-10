@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Style A: Candlelight Vigil</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0c0a09;
+    --surface: #1a1614;
+    --surface-hover: #231f1c;
+    --border: #2e2723;
+    --text: #e7e0d8;
+    --text-muted: #a89e94;
+    --text-dim: #6b6058;
+    --accent: #d4a574;
+    --accent-soft: rgba(212, 165, 116, 0.15);
+    --civilian: #7ca8c4;
+    --military: #a89e94;
+    --glow: rgba(212, 165, 116, 0.06);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Inter', -apple-system, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+    line-height: 1.6;
+  }
+
+  /* Subtle warm gradient at the top */
+  body::before {
+    content: '';
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    height: 400px;
+    background: radial-gradient(ellipse at 50% -20%, rgba(212, 165, 116, 0.04) 0%, transparent 70%);
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  .container { max-width: 1100px; margin: 0 auto; padding: 0 24px; position: relative; z-index: 1; }
+
+  /* Header */
+  header {
+    padding: 32px 0;
+    border-bottom: 1px solid var(--border);
+  }
+  header .container { display: flex; justify-content: space-between; align-items: center; }
+  .site-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    font-weight: 400;
+    color: var(--text);
+    letter-spacing: 0.02em;
+  }
+  .site-title span { color: var(--accent); }
+  nav a {
+    color: var(--text-muted);
+    text-decoration: none;
+    font-size: 13px;
+    margin-left: 28px;
+    font-weight: 300;
+    transition: color 0.2s;
+  }
+  nav a:hover { color: var(--accent); }
+
+  /* Back link */
+  .back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--text-dim);
+    text-decoration: none;
+    font-size: 13px;
+    margin: 32px 0 40px;
+    transition: color 0.2s;
+  }
+  .back-link:hover { color: var(--accent); }
+
+  /* Conflict header */
+  .conflict-header { margin-bottom: 40px; }
+  .conflict-header h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 42px;
+    font-weight: 400;
+    color: var(--text);
+    margin-bottom: 12px;
+    line-height: 1.2;
+  }
+  .conflict-header .region {
+    font-size: 11px;
+    color: var(--text-dim);
+    background: var(--surface);
+    padding: 3px 10px;
+    border-radius: 3px;
+    display: inline-block;
+    margin-bottom: 12px;
+  }
+  .conflict-header p {
+    color: var(--text-muted);
+    font-size: 14px;
+    max-width: 680px;
+    font-weight: 300;
+    line-height: 1.7;
+  }
+  .conflict-header .date-range {
+    font-size: 12px;
+    color: var(--text-dim);
+    margin-top: 8px;
+  }
+
+  /* Stats */
+  .stats {
+    display: flex;
+    gap: 40px;
+    margin-bottom: 36px;
+    padding: 20px 0;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+  }
+  .stat-number {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 28px;
+    color: var(--text);
+    display: block;
+  }
+  .stat-label {
+    font-size: 11px;
+    color: var(--text-dim);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+  }
+
+  /* Victim grid */
+  .victim-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    margin-bottom: 60px;
+  }
+
+  .victim-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 16px;
+    display: flex;
+    gap: 14px;
+    transition: background 0.2s, border-color 0.2s;
+  }
+  .victim-card:hover {
+    background: var(--surface-hover);
+    border-color: rgba(212, 165, 116, 0.2);
+  }
+
+  .victim-photo {
+    width: 56px;
+    height: 56px;
+    border-radius: 6px;
+    object-fit: cover;
+    flex-shrink: 0;
+  }
+  .victim-avatar {
+    width: 56px;
+    height: 56px;
+    border-radius: 6px;
+    background: rgba(212, 165, 116, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px;
+    color: var(--accent);
+  }
+
+  .victim-info { flex: 1; min-width: 0; }
+  .victim-name-row { display: flex; align-items: start; justify-content: space-between; gap: 8px; margin-bottom: 2px; }
+  .victim-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 16px;
+    color: var(--text);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .victim-identity {
+    font-size: 10px;
+    padding: 2px 8px;
+    border-radius: 3px;
+    flex-shrink: 0;
+    border: 1px solid;
+  }
+  .identity-civilian { background: rgba(124, 168, 196, 0.1); color: var(--civilian); border-color: rgba(124, 168, 196, 0.2); }
+  .identity-military { background: rgba(168, 158, 148, 0.1); color: var(--military); border-color: rgba(168, 158, 148, 0.2); }
+
+  .victim-original { font-size: 12px; color: var(--text-dim); margin-bottom: 4px; }
+  .victim-meta { font-size: 12px; color: var(--text-muted); font-weight: 300; }
+  .victim-meta span + span::before { content: ' \00b7 '; color: var(--text-dim); }
+  .victim-location { font-size: 12px; color: var(--text-dim); margin-top: 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .victim-footer { display: flex; align-items: center; gap: 8px; margin-top: 4px; }
+  .victim-date { font-size: 11px; color: var(--text-dim); }
+  .victim-source {
+    font-size: 10px;
+    color: var(--accent);
+    opacity: 0.6;
+    text-decoration: none;
+    transition: opacity 0.2s;
+  }
+  .victim-source:hover { opacity: 1; }
+
+  /* Footer */
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 40px 0;
+    text-align: center;
+  }
+  footer p {
+    font-size: 12px;
+    color: var(--text-dim);
+    font-weight: 300;
+    line-height: 1.8;
+  }
+  footer .ethos {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 15px;
+    color: var(--text-muted);
+    font-style: italic;
+    margin-bottom: 12px;
+  }
+
+  /* Style label */
+  .style-label {
+    position: fixed;
+    top: 16px;
+    right: 16px;
+    background: var(--accent);
+    color: var(--bg);
+    padding: 6px 14px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 500;
+    z-index: 100;
+  }
+
+  @media (max-width: 768px) {
+    .victim-grid { grid-template-columns: 1fr; }
+    .conflict-header h1 { font-size: 32px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="style-label">A: Candlelight Vigil</div>
+
+<header>
+  <div class="container">
+    <div class="site-title">War Victims <span>Memorial</span></div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Search</a>
+    </nav>
+  </div>
+</header>
+
+<div class="container">
+  <a href="#" class="back-link">&larr; Back to all conflicts</a>
+
+  <div class="conflict-header">
+    <span class="region">Middle East</span>
+    <h1>Iran Conflict</h1>
+    <p>Documenting casualties of the Iran-Israel conflict, including the devastating Minab school attack that claimed the lives of 100+ children.</p>
+    <div class="date-range">2024 &ndash; Present</div>
+  </div>
+
+  <div class="stats">
+    <div>
+      <span class="stat-number">140</span>
+      <span class="stat-label">Total</span>
+    </div>
+    <div>
+      <span class="stat-number">127</span>
+      <span class="stat-label">Civilians</span>
+    </div>
+    <div>
+      <span class="stat-number">13</span>
+      <span class="stat-label">Military</span>
+    </div>
+  </div>
+
+  <div class="victim-grid">
+    <div class="victim-card">
+      <img src="../public/photos/iran/reza-habashian.jpg" alt="" class="victim-photo">
+      <div class="victim-info">
+        <div class="victim-name-row">
+          <div class="victim-name">Reza Habashian</div>
+          <span class="victim-identity identity-civilian">civilian</span>
+        </div>
+        <div class="victim-meta"><span>Iranian</span><span>Age 8</span></div>
+        <div class="victim-location">Minab, Hormozgan Province</div>
+        <div class="victim-footer">
+          <span class="victim-date">March 2, 2026</span>
+          <a href="#" class="victim-source">source</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="victim-card">
+      <img src="../public/photos/iran/zahra-bahrami.jpg" alt="" class="victim-photo">
+      <div class="victim-info">
+        <div class="victim-name-row">
+          <div class="victim-name">Zahra Bahrami</div>
+          <span class="victim-identity identity-civilian">civilian</span>
+        </div>
+        <div class="victim-original">زهرا بهرامی</div>
+        <div class="victim-meta"><span>Iranian</span><span>Age 10</span></div>
+        <div class="victim-location">Minab, Hormozgan Province</div>
+        <div class="victim-footer">
+          <span class="victim-date">March 2, 2026</span>
+          <a href="#" class="victim-source">source</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="victim-card">
+      <div class="victim-avatar">MZ</div>
+      <div class="victim-info">
+        <div class="victim-name-row">
+          <div class="victim-name">Mohammad Reza Zahedi</div>
+          <span class="victim-identity identity-military">military</span>
+        </div>
+        <div class="victim-original">محمدرضا زاهدی</div>
+        <div class="victim-meta"><span>Iranian</span></div>
+        <div class="victim-location">Damascus, Syria &mdash; Israeli strike on Iranian Consulate</div>
+        <div class="victim-footer">
+          <span class="victim-date">April 1, 2024</span>
+          <a href="#" class="victim-source">source</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="victim-card">
+      <img src="../public/photos/iran/niyayesh-salehi.jpg" alt="" class="victim-photo">
+      <div class="victim-info">
+        <div class="victim-name-row">
+          <div class="victim-name">Niyayesh Salehi</div>
+          <span class="victim-identity identity-civilian">civilian</span>
+        </div>
+        <div class="victim-meta"><span>Iranian</span><span>Age 7</span></div>
+        <div class="victim-location">Minab, Hormozgan Province</div>
+        <div class="victim-footer">
+          <span class="victim-date">March 2, 2026</span>
+          <a href="#" class="victim-source">source</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="victim-card">
+      <img src="../public/photos/iran/helma-ghsamy.jpg" alt="" class="victim-photo">
+      <div class="victim-info">
+        <div class="victim-name-row">
+          <div class="victim-name">Helma Ghsamy</div>
+          <span class="victim-identity identity-civilian">civilian</span>
+        </div>
+        <div class="victim-meta"><span>Iranian</span><span>Age 11</span></div>
+        <div class="victim-location">Minab, Hormozgan Province</div>
+        <div class="victim-footer">
+          <span class="victim-date">March 2, 2026</span>
+          <a href="#" class="victim-source">source</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="victim-card">
+      <img src="../public/photos/iran/samira-malahi.jpg" alt="" class="victim-photo">
+      <div class="victim-info">
+        <div class="victim-name-row">
+          <div class="victim-name">Samira Malahi</div>
+          <span class="victim-identity identity-civilian">civilian</span>
+        </div>
+        <div class="victim-meta"><span>Iranian</span><span>Age 9</span></div>
+        <div class="victim-location">Minab, Hormozgan Province</div>
+        <div class="victim-footer">
+          <span class="victim-date">March 2, 2026</span>
+          <a href="#" class="victim-source">source</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="container">
+    <p class="ethos">&ldquo;Every life matters. Every name deserves to be remembered.&rdquo;</p>
+    <p>This memorial is a record, not a judgment. Data sourced from verified news agencies and official reports.</p>
+  </div>
+</footer>
+
+</body>
+</html>

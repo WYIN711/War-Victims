@@ -1,0 +1,201 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Report — Names of War Victims">
+  <div class="max-w-3xl mx-auto px-6 py-12">
+    <h1 class="font-serif text-3xl md:text-4xl text-primary mb-4">Submit a Report</h1>
+    <p class="text-sm text-muted font-light mb-8 leading-relaxed">
+      Help us keep this memorial accurate. Use this form to report data corrections,
+      submit new victim information, or provide general feedback. All submissions are
+      reviewed before any changes are made.
+    </p>
+
+    <form id="report-form" class="space-y-6">
+      <!-- Report Type -->
+      <fieldset>
+        <legend class="font-serif text-lg text-primary mb-3 font-normal">Report Type <span class="text-accent-warm">*</span></legend>
+        <div class="flex flex-col sm:flex-row gap-4">
+          <label class="flex items-center gap-2 text-sm text-muted font-light cursor-pointer">
+            <input type="radio" name="reportType" value="correction" required class="accent-accent-warm" />
+            Data Correction
+          </label>
+          <label class="flex items-center gap-2 text-sm text-muted font-light cursor-pointer">
+            <input type="radio" name="reportType" value="new_data" class="accent-accent-warm" />
+            New Victim Data
+          </label>
+          <label class="flex items-center gap-2 text-sm text-muted font-light cursor-pointer">
+            <input type="radio" name="reportType" value="feedback" class="accent-accent-warm" />
+            General Feedback
+          </label>
+        </div>
+      </fieldset>
+
+      <!-- Victim Name -->
+      <div>
+        <label for="victimName" class="block font-serif text-lg text-primary mb-2 font-normal">Victim Name</label>
+        <input
+          type="text"
+          id="victimName"
+          name="victimName"
+          placeholder="Full name of the victim (if applicable)"
+          class="w-full border border-border-light rounded px-4 py-2.5 text-sm text-primary font-light placeholder:text-muted/50 focus:outline-none focus:border-accent-warm transition-colors"
+        />
+      </div>
+
+      <!-- Conflict -->
+      <div>
+        <label for="conflict" class="block font-serif text-lg text-primary mb-2 font-normal">Conflict <span class="text-accent-warm">*</span></label>
+        <select
+          id="conflict"
+          name="conflict"
+          required
+          class="w-full border border-border-light rounded px-4 py-2.5 text-sm text-primary font-light focus:outline-none focus:border-accent-warm transition-colors bg-white"
+        >
+          <option value="" disabled selected>Select a conflict</option>
+          <option value="gaza">Gaza Conflict</option>
+          <option value="russia-ukraine">Russia-Ukraine Conflict</option>
+          <option value="iran">Iran Conflict</option>
+          <option value="other">Not Applicable / Other</option>
+        </select>
+      </div>
+
+      <!-- Details -->
+      <div>
+        <label for="details" class="block font-serif text-lg text-primary mb-2 font-normal">Details <span class="text-accent-warm">*</span></label>
+        <textarea
+          id="details"
+          name="details"
+          required
+          minlength="10"
+          rows="5"
+          placeholder="Describe the correction, new information, or feedback..."
+          class="w-full border border-border-light rounded px-4 py-2.5 text-sm text-primary font-light placeholder:text-muted/50 focus:outline-none focus:border-accent-warm transition-colors resize-y"
+        ></textarea>
+        <p class="text-xs text-muted/60 mt-1">Minimum 10 characters</p>
+      </div>
+
+      <!-- Source URL -->
+      <div>
+        <label for="sourceUrl" class="block font-serif text-lg text-primary mb-2 font-normal">Source URL</label>
+        <input
+          type="url"
+          id="sourceUrl"
+          name="sourceUrl"
+          placeholder="https://example.com/article"
+          class="w-full border border-border-light rounded px-4 py-2.5 text-sm text-primary font-light placeholder:text-muted/50 focus:outline-none focus:border-accent-warm transition-colors"
+        />
+      </div>
+
+      <!-- Email -->
+      <div>
+        <label for="email" class="block font-serif text-lg text-primary mb-2 font-normal">Email</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="your@email.com (optional, for follow-up)"
+          class="w-full border border-border-light rounded px-4 py-2.5 text-sm text-primary font-light placeholder:text-muted/50 focus:outline-none focus:border-accent-warm transition-colors"
+        />
+      </div>
+
+      <!-- Error message -->
+      <div id="form-error" class="hidden bg-red-50 border border-red-200 rounded p-4 text-sm text-red-700"></div>
+
+      <!-- Submit -->
+      <button
+        type="submit"
+        class="inline-flex items-center justify-center bg-primary text-white px-6 py-2.5 rounded text-sm font-light hover:bg-primary/90 transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
+      >
+        Submit Report
+      </button>
+    </form>
+
+    <!-- Success message -->
+    <div id="form-success" class="hidden">
+      <div class="bg-surface border border-border-light rounded p-8 text-center">
+        <h2 class="font-serif text-2xl text-primary mb-3">Thank You</h2>
+        <p class="text-sm text-muted font-light leading-relaxed">
+          Your report has been submitted successfully. We review all submissions
+          and will update the memorial as appropriate.
+        </p>
+        <a
+          href="/"
+          class="inline-block mt-6 text-accent-warm hover:text-accent transition-colors text-sm font-light underline underline-offset-2"
+        >
+          Return to the memorial
+        </a>
+      </div>
+    </div>
+  </div>
+</Layout>
+
+<script>
+  const form = document.getElementById('report-form') as HTMLFormElement;
+  const errorDiv = document.getElementById('form-error') as HTMLDivElement;
+  const successDiv = document.getElementById('form-success') as HTMLDivElement;
+  const apiUrl = import.meta.env.PUBLIC_REPORT_API_URL;
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    errorDiv.classList.add('hidden');
+
+    const formData = new FormData(form);
+    const data = {
+      reportType: formData.get('reportType'),
+      victimName: formData.get('victimName') || undefined,
+      conflict: formData.get('conflict'),
+      details: formData.get('details'),
+      sourceUrl: formData.get('sourceUrl') || undefined,
+      email: formData.get('email') || undefined,
+    };
+
+    // Client-side validation
+    if (!data.reportType) {
+      showError('Please select a report type.');
+      return;
+    }
+    if (!data.conflict) {
+      showError('Please select a conflict.');
+      return;
+    }
+    if (!data.details || (data.details as string).length < 10) {
+      showError('Please provide at least 10 characters in the details field.');
+      return;
+    }
+
+    const submitBtn = form.querySelector('button[type="submit"]') as HTMLButtonElement;
+    submitBtn.disabled = true;
+    submitBtn.textContent = 'Submitting...';
+
+    try {
+      if (!apiUrl) {
+        throw new Error('Report API is not configured.');
+      }
+
+      const res = await fetch(apiUrl, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(data),
+      });
+
+      if (!res.ok) {
+        const body = await res.json().catch(() => ({}));
+        throw new Error(body.message || `Submission failed (${res.status})`);
+      }
+
+      form.classList.add('hidden');
+      successDiv.classList.remove('hidden');
+    } catch (err: any) {
+      showError(err.message || 'Something went wrong. Please try again later.');
+      submitBtn.disabled = false;
+      submitBtn.textContent = 'Submit Report';
+    }
+  });
+
+  function showError(msg: string) {
+    errorDiv.textContent = msg;
+    errorDiv.classList.remove('hidden');
+    errorDiv.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  }
+</script>

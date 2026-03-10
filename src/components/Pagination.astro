@@ -1,0 +1,49 @@
+---
+interface Props {
+  currentPage: number;
+  totalPages: number;
+  baseUrl: string;
+}
+
+const { currentPage, totalPages, baseUrl } = Astro.props;
+const prevPage = currentPage > 1 ? currentPage - 1 : null;
+const nextPage = currentPage < totalPages ? currentPage + 1 : null;
+
+function pageUrl(page: number) {
+  return page === 1 ? `${baseUrl}/` : `${baseUrl}/${page}/`;
+}
+---
+
+{totalPages > 1 && (
+  <nav class="flex items-center justify-center gap-4 mt-8" aria-label="Pagination">
+    {prevPage ? (
+      <a
+        href={pageUrl(prevPage)}
+        class="text-sm text-muted hover:text-accent-warm transition-colors border border-border rounded px-3 py-1.5 font-light"
+        data-astro-prefetch
+      >
+        &larr; Previous
+      </a>
+    ) : (
+      <span class="text-sm text-dim/50 border border-border-light rounded px-3 py-1.5 font-light">
+        &larr; Previous
+      </span>
+    )}
+    <span class="text-sm text-dim font-light">
+      Page {currentPage} of {totalPages}
+    </span>
+    {nextPage ? (
+      <a
+        href={pageUrl(nextPage)}
+        class="text-sm text-muted hover:text-accent-warm transition-colors border border-border rounded px-3 py-1.5 font-light"
+        data-astro-prefetch
+      >
+        Next &rarr;
+      </a>
+    ) : (
+      <span class="text-sm text-dim/50 border border-border-light rounded px-3 py-1.5 font-light">
+        Next &rarr;
+      </span>
+    )}
+  </nav>
+)}

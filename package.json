@@ -1,0 +1,24 @@
+{
+  "name": "war-victims",
+  "type": "module",
+  "version": "0.0.1",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro",
+    "scrape": "node scripts/scrape-sources.mjs",
+    "research": "node scripts/update-data.mjs",
+    "research:iran": "node scripts/research-iran.mjs",
+    "validate": "node scripts/validate-data.mjs",
+    "pipeline": "node scripts/scrape-sources.mjs --output-pending --limit=200 && node scripts/update-data.mjs --output-pending --skip-gaza && node scripts/research-iran.mjs --output-pending --recent-only && node scripts/validate-data.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.78.0",
+    "@astrojs/tailwind": "^6.0.2",
+    "anthropic": "^0.0.0",
+    "astro": "^5.17.1",
+    "astro-pagefind": "^1.8.5",
+    "tailwindcss": "^3.4.19"
+  }
+}

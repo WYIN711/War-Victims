@@ -1,0 +1,33 @@
+---
+import { getVictimsByConflict } from '../lib/data';
+
+interface Props {
+  slug: string;
+  name: string;
+  description: string;
+  dateRange: string;
+  region: string;
+}
+
+const { slug, name, description } = Astro.props;
+const victims = getVictimsByConflict(slug);
+const count = victims.length;
+const formattedCount = count.toLocaleString();
+---
+
+<a
+  href={`/conflict/${slug}/`}
+  class="block bg-white border border-border-light rounded p-6 hover:border-accent/30 hover:shadow-sm transition-all group"
+>
+  <h3 class="font-serif text-xl text-primary group-hover:text-accent-warm transition-colors mb-3">
+    {name}
+  </h3>
+  <p class="text-sm text-muted font-light mb-4 line-clamp-2">
+    {description}
+  </p>
+  <div class="text-xs text-right">
+    <span class="text-accent-warm">
+      {formattedCount} {count === 1 ? 'record' : 'records'}
+    </span>
+  </div>
+</a>

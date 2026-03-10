@@ -1,0 +1,91 @@
+---
+import type { Victim } from '../lib/data';
+
+interface Props {
+  victim: Victim;
+}
+
+const { victim } = Astro.props;
+
+const formattedDate = victim.dateOfDeath
+  ? new Date(victim.dateOfDeath).toLocaleDateString('en-US', {
+      year: 'numeric',
+      month: 'long',
+      day: 'numeric',
+    })
+  : 'Date unknown';
+
+const identityColor = victim.identity === 'civilian'
+  ? 'bg-[#4a7c93]/8 text-[#4a7c93]'
+  : 'bg-[#7a6b5d]/8 text-[#7a6b5d]';
+
+// Generate initials and a deterministic warm color from the name
+const initials = victim.name
+  .split(' ')
+  .filter(Boolean)
+  .slice(0, 2)
+  .map((w) => w[0])
+  .join('')
+  .toUpperCase();
+
+const warmColors = [
+  'bg-amber-100/60',
+  'bg-orange-100/60',
+  'bg-rose-100/50',
+  'bg-stone-100/80',
+  'bg-yellow-100/50',
+  'bg-red-100/40',
+];
+const colorIndex = victim.name.split('').reduce((acc, c) => acc + c.charCodeAt(0), 0) % warmColors.length;
+const avatarBg = warmColors[colorIndex];
+---
+
+<article
+  class="bg-white p-5 flex gap-4 hover:bg-[#faf9f7] transition-colors"
+  data-pagefind-body
+>
+  <div class="flex-shrink-0">
+    {victim.photo ? (
+      <img
+        src={victim.photo}
+        alt={victim.name}
+        class="w-[52px] h-[52px] rounded-full object-cover border-2 border-border-light"
+        loading="lazy"
+      />
+    ) : (
+      <div class={`w-[52px] h-[52px] rounded-full flex items-center justify-center border-2 border-border-light ${avatarBg}`}>
+        <span class="font-serif text-base text-accent">{initials}</span>
+      </div>
+    )}
+  </div>
+  <div class="flex-1 min-w-0">
+    <div class="flex items-start justify-between gap-2 mb-0.5">
+      <h3 class="font-serif text-base text-primary font-medium" data-pagefind-meta="title">
+        {victim.name}
+      </h3>
+      <span class={`text-[10px] px-2 py-0.5 rounded-full flex-shrink-0 ${identityColor}`} data-pagefind-filter="identity">
+        {victim.identity}
+      </span>
+    </div>
+    {victim.nameOriginal && (
+      <p class="text-xs text-dim mb-1">{victim.nameOriginal}</p>
+    )}
+    <div class="flex flex-wrap gap-x-3 gap-y-0.5 text-[13px] text-muted font-light">
+      <span data-pagefind-filter="nationality">{victim.nationality}</span>
+      {victim.age !== null && <span>&middot; Age {victim.age}</span>}
+    </div>
+    <p class="text-xs text-dim mt-1 line-clamp-1">{victim.location}</p>
+    <div class="flex items-center gap-2.5 mt-1.5">
+      <p class="text-xs text-dim">{formattedDate}</p>
+      {victim.source && (
+        <a
+          href={victim.source}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="text-[10px] text-accent-warm hover:opacity-70 transition-opacity border-b border-dotted border-accent-warm"
+          title="Data source"
+        >source</a>
+      )}
+    </div>
+  </div>
+</article>

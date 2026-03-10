@@ -1,0 +1,104 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="About — Names of War Victims">
+  <div class="max-w-3xl mx-auto px-6 py-12">
+    <h1 class="font-serif text-3xl md:text-4xl text-primary mb-8">About This Memorial</h1>
+
+    <div class="space-y-8 text-sm text-muted leading-relaxed font-light">
+      <section>
+        <h2 class="font-serif text-xl text-primary mb-3 font-normal">Our Mission</h2>
+        <p>
+          The Names of War Victims is a non-partisan project that attempts to record the names
+          and basic information of individuals who have lost their lives in military conflicts.
+          We believe that every person — regardless of nationality, allegiance, or circumstances —
+          deserves to be remembered.
+        </p>
+        <p class="mt-2">
+          This site takes no political stance on any conflict. It does not assign blame or make
+          judgments. It exists solely as a place of remembrance for the human cost of war.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="font-serif text-xl text-primary mb-3 font-normal">Methodology</h2>
+        <p>
+          Victim records are compiled from publicly available sources including government reports,
+          international organizations (UN OCHA, ICRC), verified news outlets, memorial databases,
+          and press freedom organizations (CPJ, RSF). Each entry is cross-referenced where possible,
+          but we rely on the accuracy of the original sources.
+        </p>
+        <p class="mt-2">
+          Names may be transliterated differently across sources. Ages, dates, locations, and
+          identity classifications (civilian/military) are recorded as reported by the original
+          source and may contain inaccuracies.
+        </p>
+      </section>
+
+      <section class="bg-surface border border-border-light rounded p-5">
+        <h2 class="font-serif text-xl text-primary mb-3 font-normal">Data Disclaimer</h2>
+        <p>
+          <strong class="font-medium text-primary">We cannot guarantee that these records are 100% complete or accurate.</strong>
+          Armed conflicts produce chaotic conditions where documentation is inherently difficult.
+          Many victims are never officially recorded. Identities may be uncertain, and details
+          may conflict across sources.
+        </p>
+        <p class="mt-2">
+          This memorial is our best effort to honor the dead with the information available to us.
+          It is a living document — we continually update and correct records as better information
+          becomes available. If you find an error or know of someone who should be included,
+          please <a href="/report" class="text-accent-warm hover:text-accent underline underline-offset-2">submit a report</a>.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="font-serif text-xl text-primary mb-3 font-normal">Data Sources</h2>
+        <ul class="list-disc list-inside space-y-1 text-muted">
+          <li>United Nations Office for the Coordination of Humanitarian Affairs (OCHA)</li>
+          <li>International Committee of the Red Cross (ICRC)</li>
+          <li>Tech for Palestine — Gaza Victim Name Data</li>
+          <li>Committee to Protect Journalists (CPJ)</li>
+          <li>Reporters Without Borders (RSF)</li>
+          <li>Doctors Without Borders / MSF</li>
+          <li>Government casualty reports and official statements</li>
+          <li>Verified news reporting from major international outlets</li>
+          <li>Academic and memorial databases (GUFSJP, Euro-Med Monitor)</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2 class="font-serif text-xl text-primary mb-3 font-normal">Contributing & Corrections</h2>
+        <p>
+          We welcome corrections, additions, and any information that helps make this memorial
+          more accurate. You can report issues in two ways:
+        </p>
+        <div class="mt-4 flex flex-col sm:flex-row gap-3">
+          <a
+            href="/report"
+            class="inline-flex items-center justify-center text-accent-warm hover:text-accent transition-colors border border-border rounded px-4 py-2 text-sm"
+          >
+            Report an error or missing name
+          </a>
+          <a
+            href="https://github.com/WYIN711/War-Victims"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center text-accent-warm hover:text-accent transition-colors border border-border rounded px-4 py-2 text-sm"
+          >
+            View on GitHub &rarr;
+          </a>
+        </div>
+      </section>
+
+      <section>
+        <h2 class="font-serif text-xl text-primary mb-3 font-normal">Privacy & Respect</h2>
+        <p>
+          We treat all victim records with dignity. Photos are only included when publicly available
+          through official memorials, verified news sources, or government releases. Families who
+          wish to have a record modified or removed may contact us through GitHub or the report form.
+        </p>
+      </section>
+    </div>
+  </div>
+</Layout>

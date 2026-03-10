@@ -1,0 +1,100 @@
+name: Daily Data Update
+
+on:
+  schedule:
+    # 08:00 UTC = 16:00 HKT
+    - cron: '0 8 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      # Step 1: Structured scraping
+      - name: Scrape structured sources
+        id: scrape
+        continue-on-error: true
+        run: node scripts/scrape-sources.mjs --output-pending --limit=200
+
+      # Step 2: AI research (Russia-Ukraine + Iran only; Gaza covered by TFP scrape)
+      - name: AI research agent
+        id: research
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          node scripts/update-data.mjs --output-pending --skip-gaza
+          node scripts/research-iran.mjs --output-pending --recent-only
+
+      # Step 3: Validate all pending entries
+      - name: Validate pending entries
+        id: validate
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: node scripts/validate-data.mjs
+
+      # Step 4: Commit and push changes (if any)
+      - name: Commit and push
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add src/data/victims/
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+            echo "has_changes=false" >> $GITHUB_OUTPUT
+          else
+            ADDED=$(git diff --cached --stat | tail -1)
+            git commit -m "chore: daily data update
+
+          ${ADDED}
+
+          Automated update via GitHub Actions"
+            git push
+            echo "has_changes=true" >> $GITHUB_OUTPUT
+          fi
+
+      # Step 5: Build Astro site
+      - name: Build site
+        if: steps.commit.outputs.has_changes == 'true'
+        run: npm run build
+
+      # Step 6: Deploy to S3 + invalidate CloudFront
+      - name: Deploy to S3
+        if: steps.commit.outputs.has_changes == 'true'
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: us-east-1
+        run: |
+          aws s3 sync dist/ s3://${{ secrets.S3_BUCKET }} --delete
+          aws cloudfront create-invalidation \
+            --distribution-id ${{ secrets.CLOUDFRONT_DISTRIBUTION_ID }} \
+            --paths "/*"
+
+      # Upload logs as artifact
+      - name: Upload logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pipeline-logs-${{ github.run_number }}
+          path: logs/
+          retention-days: 14
