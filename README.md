@@ -239,7 +239,7 @@ Or use the [Report page](/report) on the live site to submit corrections or new 
 | CloudFront Distribution | `E2PBRZEIZTMVXL` |
 | CloudFront URL | `https://d3m789ll7srfhm.cloudfront.net` |
 | Custom Domain | `https://www.war-victims.info` |
-| ACM Certificate | `arn:aws:acm:us-east-1:135532122176:certificate/45bde797-...` |
+| ACM Certificate | us-east-1 (DNS validated, covers `*.war-victims.info`) |
 | Report API (API Gateway) | `https://catoh9h05g.execute-api.ap-northeast-1.amazonaws.com/reports` |
 | DynamoDB Table | `WarVictimsReports` |
 | SAM Stack | `war-victims-reports` |

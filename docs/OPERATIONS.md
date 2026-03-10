@@ -188,10 +188,10 @@ Or simply: `npm run deploy`
 | Report API | `https://catoh9h05g.execute-api.ap-northeast-1.amazonaws.com/reports` |
 | DynamoDB | `WarVictimsReports` (ap-northeast-1) |
 | SAM Stack | `war-victims-reports` (ap-northeast-1) |
-| ACM Certificate | `arn:aws:acm:us-east-1:...:certificate/45bde797-...` |
+| ACM Certificate | us-east-1 (DNS validated, covers `*.war-victims.info`) |
 | CloudFront Function | `war-victims-url-rewrite` (URL rewriting for directory routing) |
 | IAM CI User | `war-victims-ci` |
-| AWS Profile | `binky` (SSO, account 135532122176) |
+| AWS Profile | `binky` (SSO) |
 
 ## 6. Troubleshooting
 
