@@ -183,8 +183,11 @@ This script:
 1. Scans all victim JSON files for external `photo` URLs
 2. Downloads each image, resizes to 200x200 JPG
 3. Uploads to S3 at `photos/{conflict}/{name-slug}.jpg`
-4. Updates the JSON to use the local `/photos/...` path
-5. Skips photos already on S3
+4. Saves a copy to `public/photos/` (included in builds, but gitignored)
+5. Updates the JSON to use the local `/photos/...` path
+6. Skips photos already on S3
+
+**Important**: The deploy workflow uses `--exclude "photos/*"` with `--delete` to prevent wiping photos that were uploaded directly to S3. Photos in `public/photos/` are synced separately without deletion.
 
 After running, commit the JSON changes and push:
 

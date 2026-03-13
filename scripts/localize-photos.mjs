@@ -7,7 +7,7 @@
  * Usage: node scripts/localize-photos.mjs [--dry-run]
  */
 
-import { readFileSync, writeFileSync, mkdirSync } from 'fs';
+import { readFileSync, writeFileSync, mkdirSync, copyFileSync } from 'fs';
 import { join, dirname } from 'path';
 import { fileURLToPath } from 'url';
 import { execSync } from 'child_process';
@@ -105,6 +105,11 @@ for (const conflict of conflicts) {
 
       // Upload to S3 with long cache
       s3Upload(tmpFile, s3Key);
+
+      // Also save to public/ so photos survive deploy sync
+      const publicDir = join(ROOT, 'public', 'photos', conflict);
+      mkdirSync(publicDir, { recursive: true });
+      copyFileSync(tmpFile, join(ROOT, 'public', s3Key));
 
       victim.photo = localPath;
       totalDownloaded++;

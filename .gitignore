@@ -26,6 +26,9 @@ aws/.aws-sam/
 # photo download cache
 .photo-cache/
 
+# victim photos (stored on S3/CloudFront, not in git)
+public/photos/
+
 # macOS-specific files
 .DS_Store
 
