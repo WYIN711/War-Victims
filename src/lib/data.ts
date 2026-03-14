@@ -1,5 +1,7 @@
 import conflictsData from '../data/conflicts.json';
-import russiaUkraineData from '../data/victims/russia-ukraine.json';
+import russiaUkraineData1 from '../data/victims/russia-ukraine-1.json';
+import russiaUkraineData2 from '../data/victims/russia-ukraine-2.json';
+import russiaUkraineData3 from '../data/victims/russia-ukraine-3.json';
 import gazaData from '../data/victims/gaza.json';
 import iranData from '../data/victims/iran.json';
 
@@ -27,7 +29,7 @@ export interface Victim {
 }
 
 const victimsByConflict: Record<string, Victim[]> = {
-  'russia-ukraine': russiaUkraineData as Victim[],
+  'russia-ukraine': [...russiaUkraineData1, ...russiaUkraineData2, ...russiaUkraineData3] as Victim[],
   'gaza': gazaData as Victim[],
   'iran': iranData as Victim[],
 };
